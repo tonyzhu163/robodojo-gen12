@@ -1,0 +1,146 @@
+{
+  "choices": {
+    "lexicon": {
+      "bytes": 55262,
+      "sha256": "4aa25d45668981f2fb4f85a1150e2a08ac1f6c53a1b13b724bb1a5b2108aa8a6"
+    },
+    "raw": {
+      "bytes": 131434,
+      "sha256": "fa4625ad71e666601f7e0d960fc308756a0bc6d5320a934b45d66a5612a0a507"
+    },
+    "spelling": {
+      "bytes": 55765,
+      "sha256": "f26a3af55da99adcf295d96765a23b7de1dbca9e9a5d658c933f5199ffcd5941"
+    },
+    "tight": {
+      "bytes": 56036,
+      "sha256": "27bfed228415b02f7d1fdd1cb5e809e9d560569a4a8de4f387acbac5ffb29e79"
+    }
+  },
+  "consolidated": {
+    "lexicon": {
+      "bytes": 59484,
+      "sha256": "fbf01b28e8e7a90c65b6a6db9ef380011b86156c7c2dd9262f90eefea81c4d61"
+    },
+    "raw": {
+      "bytes": 143183,
+      "sha256": "bbe62bb472f37c95cdb856ca4931df2eb85cf2d7ddbc0f215bbc089eb5983734"
+    },
+    "spelling": {
+      "bytes": 59852,
+      "sha256": "9b36ca43e23426c267d5df0b14b2bd89e4be298bb70673b034121a943c81ba3b"
+    },
+    "tight": {
+      "bytes": 60225,
+      "sha256": "50f00402c61f255b7c371a1a611aeafb579f76355444a6bf3f1745019aa39501"
+    }
+  },
+  "expanded": {
+    "lexicon": {
+      "bytes": 62474,
+      "sha256": "32077f9415f12c7f24e2079b0a0e0708b2c118bf71a3a05170089681b97fd05f"
+    },
+    "raw": {
+      "bytes": 148431,
+      "sha256": "a5abebd3746807e3a7a760d8c983bf617b0e859f8ceeee8fb86e7489d237b2ae"
+    },
+    "spelling": {
+      "bytes": 62828,
+      "sha256": "7ecde22d7d0287cc680925e49622158bbc39907f2810ce0aca5762a7fec1c7fd"
+    },
+    "tight": {
+      "bytes": 63345,
+      "sha256": "9eacd3c10b0110b7e43aa65e70b1cd12c12402a08f96822b496c8b916e9ed57e"
+    }
+  },
+  "final": {
+    "lexicon": {
+      "bytes": 49884,
+      "sha256": "c31c613c5092d263909498bce5927557532acf67040265dfc12d2401ec5b740a"
+    },
+    "raw": {
+      "bytes": 116292,
+      "sha256": "1303f5ac509d1eec4acc8ed42d516ece7187d2d3ff73de38239ba3bb1c63d112"
+    },
+    "spelling": {
+      "bytes": 50405,
+      "sha256": "d8d69e8db4add7efd6ec6c79bf803b6553bdc16572c7a7ef23aa28c7b67cf632"
+    },
+    "tight": {
+      "bytes": 50849,
+      "sha256": "b656e7cbbc13737b0fb11f87bc6a3e207aa72d717f6e5121f8386cd076e078e8"
+    }
+  },
+  "next": {
+    "lexicon": {
+      "bytes": 52155,
+      "sha256": "9b2e35d0a3d633328b1be31e4e20e0c6a74e7df7346fb8b090b5f2030f5b2ef3"
+    },
+    "raw": {
+      "bytes": 121912,
+      "sha256": "686bbc888f9fe2519bb106b659d0803120eaf21449c57f1cab194fdaeba5b673"
+    },
+    "spelling": {
+      "bytes": 52655,
+      "sha256": "abc13e0b571a23215b50bffc7366b262d6bccd221074acaf5e684efb523dc8d4"
+    },
+    "tight": {
+      "bytes": 52955,
+      "sha256": "5eae331fe7d34abfe29da92b7c82f95bc395ec574e92a35fa25e4e19893fd582"
+    }
+  },
+  "shared": {
+    "lexicon": {
+      "bytes": 52420,
+      "sha256": "6012531c486823edffc6dc8af857cdc0a989c25f9f1efcc357b94bc8d603fded"
+    },
+    "raw": {
+      "bytes": 122555,
+      "sha256": "b85438ca28a1af148aa5e8e388447c95b788bcb97ff9dc65ae4f25bbb4a005db"
+    },
+    "spelling": {
+      "bytes": 52969,
+      "sha256": "70d4f9b736ffccdf36e1a9ebf53b8c251340d73f0ee4bd72418b47369b87362c"
+    },
+    "tight": {
+      "bytes": 53222,
+      "sha256": "f0e7ccbe90b4221f7654fac1f09ec667840fd3d8d4f40e39277d22360ea7f543"
+    }
+  },
+  "smoothed": {
+    "lexicon": {
+      "bytes": 52501,
+      "sha256": "264525ae3af1350f0411145bcd60edc1e630d4260077438318fc5eb6c29f977e"
+    },
+    "raw": {
+      "bytes": 122758,
+      "sha256": "523fd324c1266e0bbd6e9aebf7cf689e13f2ac4decacbc5bf0a74a8689a94154"
+    },
+    "spelling": {
+      "bytes": 53050,
+      "sha256": "0291b9bfaa248029a1261e2d09e19633a8819176b7491828a1533d55b661d8c0"
+    },
+    "tight": {
+      "bytes": 53303,
+      "sha256": "dbb9b6d94aca5796ae764c5998fa27753bf6ebea74b0cb469296f3cfab4e82b9"
+    }
+  },
+  "unified": {
+    "lexicon": {
+      "bytes": 58540,
+      "sha256": "61c9091e1e359cb413d2fd21999fdc2674dc735fc9f94679e3623e8c190e02eb"
+    },
+    "raw": {
+      "bytes": 142298,
+      "sha256": "28ca6f3da7ad1634871adc7e8e08d01ec6194333e3f66d25cc91e19d22ae4f8b"
+    },
+    "spelling": {
+      "bytes": 58933,
+      "sha256": "18967e7f74d58bf69a5d9e0e3fa91c7a9efe6bf9695f15798807a3c6fa048dda"
+    },
+    "tight": {
+      "bytes": 59276,
+      "sha256": "5af25318aa687db29d40569da1d0c3f36722b06f35dd1957d13648e01456352c"
+    }
+  }
+}

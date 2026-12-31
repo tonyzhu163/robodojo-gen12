@@ -1,0 +1,19 @@
+{
+  "checkpoint": "rgb-c31c613c5092d263",
+  "files": {
+    ".python-version": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "deploy.py": "67efe346faa77541de8af23ab15d8bb2352837ec5c76739744cd0cece19b8474",
+    "deploy.yml": "0ee2b95fd3339dfcdf7668803c9f0a98a1545685d20b4cc792a2f6e0f1d20737",
+    "eval.sh": "b66d7597e8c9ca97366f0c45f11321b4b8eb467dd0057c828a73da177bf915cd",
+    "install.sh": "afbb1b4b2a51d5cae5c7147791316c36afc5da741ca4b06b436fa4ca4b6a151e",
+    "model.py": "f45875a8551105bb057f1316fe250325be22118d33daf9925ad443cc179529f3",
+    "policy.py": "c31c613c5092d263909498bce5927557532acf67040265dfc12d2401ec5b740a",
+    "pyproject.toml": "8cca702bc36b889e622e74123ff3e8eddbfcba2410a19838c25b97d4d16a1fa2",
+    "setup_eval_env_client.sh": "85d7bbc1131dd691978e6c6d1b06731ce9e7cfcffa3c0e930b4ec8be73b5044c",
+    "setup_eval_policy_server.sh": "307053b7fc57cab3cc78a68558a5ff39f7ca54d84a24fab5595bc492bfdea95e",
+    "uv.lock": "10c7bfdf9a04ffd2112d9615e267219ddecabda0cb4954dcfe74ac6bbce39683",
+    "verify.py": "ecd39bccec2346aebe4ebafbb12290c3daa4eeedf3e831a650a623bf0683e4f0"
+  },
+  "policy_bytes": 49884
+}

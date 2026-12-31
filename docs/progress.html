@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Gen12 · Success and source size</title>
+<style>
+:root{color-scheme:light;--ink:#142c32;--muted:#4f6569;--sea:#007763;--red:#a03c2a;
+ --paper:#faf9f4;--edge:#d9ded9;--green:#b8efd6;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1240px;margin:auto;padding:28px clamp(16px,4vw,55px) 52px}
+header,.key,.legend,.pickers,.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,.top{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding-bottom:13px}
+.brand,.kicker,.axis,label{font:600 12px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.09em}
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brand:before{content:"";width:16px;height:16px;border:5px solid var(--sea);border-radius:50%}
+.kicker{color:var(--sea)}
+h1,h2,.headline{font-family:Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(38px,5vw,68px);margin:26px 0 7px}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:8px}
+p{margin:0;color:var(--muted)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 276px;margin:24px 0 15px;border:1px solid var(--edge);background:white}
+.plot{padding:18px 18px 10px;min-width:0}
+svg{display:block;width:100%;height:auto}
+svg text{font:14px var(--mono);fill:var(--muted)}
+.grid,.vert{fill:none;stroke:#d7dfdd;stroke-width:1}
+.vert{stroke-dasharray:3 5}
+.guide{stroke:#65ab9d;stroke-width:1.5;stroke-dasharray:3 4;fill:none}
+.frontier,.halo{stroke:var(--sea);stroke-width:2.5;fill:none}
+.inactive,.cross{stroke:#627279;stroke-width:2;fill:none}
+.inactive{stroke-dasharray:4 3}
+.leader{fill:none;stroke:#91a7a4;stroke-width:1.2}
+.point{stroke:white;stroke-width:1.6}
+.annotation,.caption{paint-order:stroke;stroke:white;stroke-width:6px;stroke-linejoin:round}
+.annotation{font:bold 16px var(--mono);fill:var(--ink)}
+.caption{font:13px system-ui,sans-serif}
+aside{background:#102f34;color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:15px}
+aside .kicker{color:var(--green)}
+.headline{font-size:clamp(44px,5vw,64px);margin-bottom:5px}
+aside p{font-size:14px;color:#c9dcdd}
+aside strong{font:500 20px var(--mono)}
+.note{border-top:1px solid #446269;padding-top:14px}
+.key,.legend{font-size:13px;color:var(--muted)}
+.key span,.legend span{display:inline-flex;align-items:center;gap:6px}
+.key{margin:0 8px}
+i{display:inline-grid;place-items:center;font:600 12px var(--mono);width:16px;height:19px;border-radius:3px}
+.dot{height:10px;width:10px;border-radius:50%;margin-right:5px}
+.expand{background:#007763;fill:#007763}
+.algorithmic{background:#5250a0;fill:#5250a0}
+.formatting{background:#ba5c16;fill:#ba5c16}
+.repeat{background:#466d90;fill:#466d90}
+.ring,.hollow{border-radius:50%;height:15px;width:15px;border:2px solid var(--sea)}
+.hollow{border:2px dashed var(--muted)}
+section{margin-top:36px;border-top:1px solid var(--ink);padding-top:24px}
+.pickers{margin:16px 0;align-items:flex-end}
+.direct{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 0}
+.direct button{background:#edf1ec;color:var(--ink);border-color:transparent;font-size:14px;padding:7px 12px}
+.direct button:hover,.direct button[aria-pressed=true]{background:var(--sea);color:white}
+label{display:grid;gap:4px;color:var(--muted);flex:1;min-width:min(255px,100%)}
+select,button{font:500 15px system-ui;padding:10px 12px;border:1px solid #93a8a7;color:var(--ink);background:white;cursor:pointer;border-radius:5px}
+select{width:100%;min-width:0}
+button{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #a75f13;outline-offset:2px}
+#summary{display:flex;gap:14px;flex-wrap:wrap;background:#edf1ec;padding:16px;margin-bottom:18px}
+#summary span{display:grid;font:500 22px var(--mono);flex:1}
+#summary small{white-space:nowrap;font:13px system-ui;color:var(--muted);margin:4px 0 0}
+.scroll{overflow:auto;margin-top:14px}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px}
+th,td{padding:10px 9px;border-bottom:1px solid var(--edge);white-space:nowrap}
+th:first-child,td:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+#comparison td:nth-child(2),#comparison th:nth-child(2){text-align:right}
+td:first-child,th:first-child{padding-left:0}
+th{font-weight:500}
+thead th{color:var(--muted);font-size:13px}
+tbody tr:hover{background:#eef2ec}
+td{font-family:var(--mono)}
+.gain{background:#b4e9d9;color:#00473a}
+.loss{background:#ffd4c4;color:#842c1b}
+.kept{background:#174950;color:white}
+.miss{background:#e2e7e3;color:#556766}
+.skip{background:transparent;color:#53686f;outline:1px dashed #839597;outline-offset:-1px}
+.slots i{margin-left:3px}
+.slots i:nth-child(5n+1){margin-left:8px}
+#comparison td:nth-child(4){color:var(--sea)}
+#comparison td:nth-child(5){color:var(--red)}
+details{max-width:218px;text-align:left}
+details[open]{white-space:normal}
+details strong{font:600 12px system-ui}
+summary{cursor:pointer;color:var(--sea)}
+code{display:block;overflow-wrap:anywhere}
+small{color:var(--muted)}
+footer{font-size:13px;margin-top:30px;padding-top:16px;border-top:1px solid var(--edge)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr}.plot{padding:12px 4px}.headline{font-size:42px}}
+@media(max-width:580px){.plot{overflow:auto}.plot svg{width:590px}.key{gap:8px}aside{display:flex}#summary span{min-width:115px}.legend{gap:8px}}
+@media print{main{padding:0}.scroll{overflow:visible}table{font-size:10px}th,td{padding:4px}.slots i{width:8px;height:12px;font-size:9px}.hero,table{break-inside:avoid}*{print-color-adjust:exact}}
+</style></head>
+<body><main>
+<header><div class="brand">RoboDojo / Gen12</div><div class="kicker">Clean development · Seed 0</div></header>
+<h1>Success and source size</h1>
+<p>Each panel schedules 20 attempts on each of 12 tasks. Higher success and fewer bytes move a policy toward the upper left.</p>
+    <div class="hero">
+      <div class="plot" tabindex="0" role="region" aria-label="Success and source size chart">
+        <svg viewBox="0 0 800 374" role="img" aria-labelledby="chartTitle chartDesc"><title id="chartTitle">Success against policy size</title><desc id="chartDesc">Higher and farther left is better. Only complete panels can be on the frontier. All points are listed in the source table.</desc><text x="66.00" y="18.00" class="axis" text-anchor="start">SUCCESS</text><path class="grid" d="M66 300.00H746"/><text x="54.00" y="305.00" class="tick" text-anchor="end">0%</text><path class="grid" d="M66 235.50H746"/><text x="54.00" y="240.50" class="tick" text-anchor="end">20%</text><path class="grid" d="M66 171.00H746"/><text x="54.00" y="176.00" class="tick" text-anchor="end">40%</text><path class="grid" d="M66 106.50H746"/><text x="54.00" y="111.50" class="tick" text-anchor="end">60%</text><path class="grid" d="M66 42.00H746"/><text x="54.00" y="47.00" class="tick" text-anchor="end">80%</text><path class="vert" d="M66.00 42V300"/><text x="66.00" y="325.00" class="tick" text-anchor="middle">0</text><path class="vert" d="M236.00 42V300"/><text x="236.00" y="325.00" class="tick" text-anchor="middle">50,000</text><path class="vert" d="M406.00 42V300"/><text x="406.00" y="325.00" class="tick" text-anchor="middle">100,000</text><path class="vert" d="M576.00 42V300"/><text x="576.00" y="325.00" class="tick" text-anchor="middle">150,000</text><path class="vert" d="M746.00 42V300"/><text x="746.00" y="325.00" class="tick" text-anchor="middle">200,000</text><text x="406.00" y="362.00" class="axis" text-anchor="middle">POLICY SIZE  /  UTF-8 BYTES</text><path class="guide" d="M66 59.47H270.76V300"/><path class="leader" d="M270.76 59.47L298.76 47.47"/><path class="leader" d="M236.76 187.12L203.76 175.12"/><path class="leader" d="M392.38 134.72L359.38 122.72"/><path class="leader" d="M496.98 95.75L524.98 114.75"/><path class="leader" d="M570.67 64.84L598.67 52.84"/><path class="leader" d="M270.76 68.88L237.76 56.88"/><g transform="translate(270.76 59.47)"><title>P08 · 74.58% · 60,225 bytes</title><circle r="12" class="halo"/><circle r="7" class="point formatting"/></g><text x="292.76" y="30.47" class="annotation" text-anchor="start">P08 · 74.58%</text><text x="292.76" y="49.47" class="caption" text-anchor="start">60,225 B · Frontier</text><g transform="translate(236.76 187.12)"><title>P01 · 35% · 50,225 bytes</title><circle r="9" class="inactive"/><path class="cross" d="M-3 -3L3 3M3 -3L-3 3"/></g><text x="70.76" y="158.12" class="annotation" text-anchor="start">P01 · 35%</text><text x="70.76" y="177.12" class="caption" text-anchor="start">50,225 B · Incomplete</text><g transform="translate(392.38 134.72)"><title>P02 · 51.25% · 95,994 bytes</title><circle r="7" class="point expand"/></g><text x="226.38" y="105.72" class="annotation" text-anchor="start">P02 · 51.25%</text><text x="226.38" y="124.72" class="caption" text-anchor="start">95,994 B · Complete</text><g transform="translate(496.98 95.75)"><title>P03 · 63.33% · 126,760 bytes</title><circle r="7" class="point expand"/></g><text x="518.98" y="120.75" class="annotation" text-anchor="start">P03 · 63.33%</text><text x="518.98" y="139.75" class="caption" text-anchor="start">126,760 B · Complete</text><g transform="translate(537.68 70.22)"><title>P04 · 71.25% · 138,729 bytes</title><circle r="9" class="inactive"/><path class="cross" d="M-3 -3L3 3M3 -3L-3 3"/></g><g transform="translate(570.67 64.84)"><title>P05 · P06 · 72.92% · 148,431 bytes</title><circle r="7" class="point expand"/></g><text x="592.67" y="35.84" class="annotation" text-anchor="start">P05/06 · 72.92%</text><text x="592.67" y="54.84" class="caption" text-anchor="start">148,431 B · Complete</text><g transform="translate(552.82 63.50)"><title>P07 · 73.33% · 143,183 bytes</title><circle r="7" class="point algorithmic"/></g><g transform="translate(270.76 68.88)"><title>P09 · 71.67% · 60,225 bytes</title><circle r="7" class="point repeat"/></g><text x="104.76" y="39.88" class="annotation" text-anchor="start">P09 · 71.67%</text><text x="104.76" y="58.88" class="caption" text-anchor="start">60,225 B · Complete</text></svg>
+        <div class="key"><span><i class="ring"></i>Pareto frontier</span>
+          <span><i class="hollow">×</i>Incomplete · excluded</span></div>
+      </div>
+      <aside>
+        <div><div class="kicker">Primary · P08</div>
+        <div class="headline">74.58%</div>
+        <p>179 wins / 240 scheduled</p></div>
+        <div><strong>60,225 bytes</strong>
+        <p>88,206 fewer than P05</p></div><div><strong>P09 · 172 / 240</strong>
+                <p>Same program. 33 of 240 matched outcomes changed.</p></div>
+        <div class="note"><strong>7 / 9</strong>
+        <p>Complete panels</p></div>
+        <p>The frontier shows the most wins achievable at each byte budget among complete runs. Repeats reuse the same layouts.</p>
+      </aside>
+    </div>
+    <div class="legend"><span><i class="dot expand"></i>Expansion</span><span><i class="dot algorithmic"></i>Algorithmic compression</span><span><i class="dot formatting"></i>Formatting compression</span><span><i class="dot repeat"></i>Repeat</span></div>
+    <section>
+      <h2>What changed by task?</h2>
+      <p>Wins use all 20 scheduled slots. Gains and losses compare B with A only where both outcomes were reported.</p>
+      <noscript>Enable JavaScript for paired comparisons. The chart and source table remain available.</noscript>
+      <div class="direct"><button data-a="4" data-b="7">Full compression</button><button data-a="4" data-b="5">Repeat expanded</button><button data-a="4" data-b="6">Shared algorithms</button><button data-a="6" data-b="7">Source compaction</button><button data-a="7" data-b="8">Repeat compact</button></div>
+    <div class="pickers">
+      <label>A · Reference<select id="first"><option value="0">P01 · 50,225 bytes · incomplete</option><option value="1">P02 · 95,994 bytes</option><option value="2">P03 · 126,760 bytes</option><option value="3">P04 · 138,729 bytes · incomplete</option><option value="4" selected>P05 · 148,431 bytes</option><option value="5">P06 · 148,431 bytes</option><option value="6">P07 · 143,183 bytes</option><option value="7">P08 · 60,225 bytes</option><option value="8">P09 · 60,225 bytes</option></select></label><label>B · Comparison<select id="second"><option value="0">P01 · 50,225 bytes · incomplete</option><option value="1">P02 · 95,994 bytes</option><option value="2">P03 · 126,760 bytes</option><option value="3">P04 · 138,729 bytes · incomplete</option><option value="4">P05 · 148,431 bytes</option><option value="5">P06 · 148,431 bytes</option><option value="6">P07 · 143,183 bytes</option><option value="7" selected>P08 · 60,225 bytes</option><option value="8">P09 · 60,225 bytes</option></select></label>
+      <button id="swap" aria-label="Swap reference and comparison">⇄ Swap</button>
+    </div>
+    <div id="summary" aria-live="polite"></div>
+    <div class="legend">
+      <span><i class="gain">+</i>Gained</span><span><i class="loss">−</i>Lost</span>
+      <span><i class="kept">●</i>Kept win</span><span><i class="miss">·</i>Both missed</span>
+      <span><i class="skip">?</i>Unpaired</span>
+    </div>
+    <div class="scroll" tabindex="0" role="region" aria-label="Per-task comparison">
+    <table id="comparison"><thead><tr><th scope="col">Task</th><th scope="col">A wins</th>
+    <th scope="col">B wins</th><th scope="col">Gained</th><th scope="col">Lost</th>
+    <th scope="col">Matched</th><th scope="col">Scheduled slots · 01–20</th></tr></thead>
+    <tbody><tr><th scope="row">Stack bowls</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Push T</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Pack objects into box</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Fold clothes</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Hang mugs</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Sweep blocks</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Pour liquid into cup</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Make toast</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Arrange largest number</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Sort nesting dolls by size</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Store laptop and headphones</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr><tr><th scope="row">Stack blocks</th><td></td><td></td><td></td><td></td><td></td><td class="slots"></td></tr></tbody></table></div>
+    <script type="application/json" id="measurements">[{"size":50225,"wins":84,"scores":[16,15,3,17,0,0,10,0,7,5,0,11],"pair":[["wwwwww.wwwww...wwwww","wwwww.wwwwwww.w..ww.",".......w.....w...w..","wwwww..wwwwwwwwwwww.","....................","....................","www.w..w...ww.w..ww.","...................?","ww.w..w...w.....w..w","..ww..........ww.w..","????????????????????","wwwww..ww.w..www...."],["wwwwww.wwww-+.+wwwww","wwwww.wwwwwww+w++ww.","...+...-+.+..w...w..","w-www++wwwwwwwwwwww+",".+.......+..........","+....+++........+++.","www.w.+w.++w-+w++-w.","...................?","ww+w+.w+++w+..++w+.-","++w-..+...+...--.w..","????????????????????","wwwww++ww+w++www++++"],["wwwww-+wwwww+++wwwww","wwwww+wwwwww-+w++ww+",".+.++.+w+++..w...w..","wwww-.+wwwwwwwwwww-+",".++..++.......++....","++.+.+.++.....+.....","www+w+.w+++ww+w++ww.","..++.+..+.+.+.....+?","ww+w+.w+++w++.++w+.-","++ww+++......+ww+w.+","????????????????????","wwwww++ww+w++www++++"],["wwwwww.wwwww+++ww-ww","wwwww+wwwwwww+w++ww+",".+.++++w++.+.w...w..","wwww-++w-wwwww-wwww+",".++..++..++...++....","+..+++.+......+.....","www+w++w+++ww+w++ww+",".....++?+.?+..+....?","ww+w+.w+++w+++++w++w","++ww+++.++++++ww+w++","????????????????????","wwwww++ww+w++www++++"],["wwwww-+wwwww+++wwwww","wwwww+wwwwwww+w++ww+","++.++..w++++.w..+w..","wwww-++www-w-w-www-.",".+...+....+....+....","..+++.+.+...+++.....","www+w++w+++ww+w++ww+",".++++..+++++.+..++.?","ww+w+.w+++w+++++w++w","++ww+++.++++++ww+w++","????????????????????","wwwww++ww+w++www++++"],["wwwwww+wwww-+++ww-ww","wwwww+wwwwwww+w++ww+","++..+++w++++.w..+-..","wwww-.+wwwwwwwwwwww+",".++..++...+....+....","+.+.+.++....+.+....+","www+w+.w+++ww+w++ww+",".+......++++++..+++?","ww+w+.w+++w+++++-++w","++ww+++..+++++ww+w.+","????????????????????","wwwww++ww+w++www++++"],["wwwww-+wwww-+++ww-ww","wwwww+wwwwwww+w++ww+",".++++++w++++.w+..w..","wwww-++wwwwwwwwwwww+",".+...++..++..+++....",".+.....+........++..","www+w+.w+++ww+w++ww+","..++.+..+.++++....+?","ww+w+.w+++w+++++w++w","++ww+++.+++.++ww+w++","????????????????????","wwwww++ww+w++www++++"],["wwwwww.wwww-+++ww-ww","wwwww+wwwwwww+w++ww+","+++++++w++++.w..+w..","ww-w-++wwwwwwwwwwww+",".+...++..+.+...+....","+.......+...+++.....","www+w++w+++ww+w++ww+","++.+.+..++++++...++?","ww+w+.w+++w+++++w++w","++ww+++.++++++ww+w++","????????????????????","wwwww++ww+w++www++++"],["wwwww-+wwwww+++ww-ww","wwwww.wwwwwww+w++ww+",".++++++w++++.w+..w..","wwwww++www-ww--wwww.",".+...++..++....+....","...++.+.+...+++.....","www+w+.w+++ww+w.+ww+","..++....+.++++....+?","ww+w+.w+++w+++++-++w","++ww+++.++++++ww+w.+","????????????????????","wwwww++ww+w++www++++"]]},{"size":95994,"wins":123,"scores":[17,18,5,19,2,7,14,0,15,6,0,20],"pair":[["wwwwww.wwww+-.-wwwww","wwwww.wwwwwww-w--ww.","...-...+-.-..w...w..","w+www--wwwwwwwwwwww-",".-.......-..........","-....---........---.","www.w.-w.--w+-w--+w.","...................?","ww-w-.w---w-..--w-.+","--w+..-...-...++.w..","????????????????????","wwwww--ww-w--www----"],["wwwwww.wwww.w.wwwwww","wwwww.wwwwwwwwwwwww.","...w....w.w..w...w..","w.wwwwwwwwwwwwwwwwww",".w.......w..........","w....www........www.","www.w.ww.www.wwww.w.","....................","wwwww.wwwwww..wwww..","www...w...w......w..","....................","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwww+w+wwwwww","wwwww+wwwwww-wwwwww+",".+.w+.++w+w..w...w..","w+ww--wwwwwwwwwwww-w",".w+..++..-....++....","w+.+.w-w+.....+.---.","www+w+-w+www+wwww+w.","..++.+..+.+.+.....+.","wwwww.wwwwww+.wwww..","www+++w...-..++++w.+","....................","wwwwwwwwwwwwwwwwwwww"],["wwwwww.wwww+w+www-ww","wwwww+wwwwwwwwwwwww+",".+.w++++w+-+.w...w..","w+ww-www-wwwww-wwwww",".w+..++..w+...++....","w..++w-w......+.---.","www+w+ww+www+wwww+w+",".....++?+.?+..+.....","wwwww.wwwwww++wwww++","www+++w.++w++++++w++","+..+++.......++..+.+","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwww+w+wwwwww","wwwww+wwwwwwwwwwwww+","++.w+..+w+w+.w..+w..","w+ww-wwwww-w-w-www--",".w...+...-+....+....","-.+++-w-+...+++.---.","www+w+ww+www+wwww+w+",".++++..+++++.+..++..","wwwww.wwwwww++wwww++","www+++w.++w++++++w++","++.++......+++.+....","wwwwwwwwwwwwwwwwwwww"],["wwwwww+wwww.w+www-ww","wwwww+wwwwwwwwwwwww+","++.-++++w+w+.w..+-..","w+ww--wwwwwwwwwwwwww",".w+..++..-+....+....","w.+.+-ww....+.+.---+","www+w+-w+www+wwww+w+",".+......++++++..+++.","wwwww.wwwwww++ww-w++","www+++w..+w++++++w.+","++.+++.....+++.+....","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwww.w+www-ww","wwwww+wwwwwwwwwwwww+",".++w++++w+w+.w+..w..","w+ww-wwwwwwwwwwwwwww",".w...++..w+..+++....","-+...--w........ww-.","www+w+-w+www+wwww+w+","..++.+..+.++++....+.","wwwww.wwwwww++wwww++","www+++w.++w.+++++w++","++++.+....++.+.+....","wwwwwwwwwwwwwwwwwwww"],["wwwwww.wwww.w+www-ww","wwwww+wwwwwwwwwwwww+","+++w++++w+w+.w..+w..","w+-w-wwwwwwwwwwwwwww",".w...++..w.+...+....","w....---+...+++.---.","www+w+ww+www+wwww+w+","++.+.+..++++++...++.","wwwww.wwwwww++wwww++","www+++w.++w++++++w++","++++.+.....+.++.....","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwww+w+www-ww","wwwww.wwwwwwwwwwwww+",".++w++++w+w+.w+..w..","w+wwwwwwww-ww--wwww-",".w...++..w+....+....","-..++-w-+...+++.---.","www+w+-w+www+ww-w+w+","..++....+.++++....+.","wwwww.wwwwww++ww-w++","www+++w.++w++++++w.+","+++++.....+++++.....","wwwwwwwwwwwwwwwwwwww"]]},{"size":126760,"wins":152,"scores":[19,19,10,17,6,7,18,7,16,13,0,20],"pair":[["wwwww+-wwwww---wwwww","wwwww-wwwwww+-w--ww-",".-.--.-w---..w...w..","wwww+.-wwwwwwwwwww+-",".--..--.......--....","--.-.-.--.....-.....","www-w-.w---ww-w--ww.","..--.-..-.-.-.....-?","ww-w-.w---w--.--w-.+","--ww---......-ww-w.-","????????????????????","wwwww--ww-w--www----"],["wwwww+-wwww-w-wwwwww","wwwww-wwwwww+wwwwww-",".-.w-.--w-w..w...w..","w-ww++wwwwwwwwwwww+w",".w-..--..+....--....","w-.-.w+w-.....-.+++.","www-w-+w-www-wwww-w.","..--.-..-.-.-.....-.","wwwww.wwwwww-.wwww..","www---w...+..----w.-","....................","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwwwwwwwwwwww","wwwwwwwwwwww.wwwwwww",".w.ww.wwwww..w...w..","wwww..wwwwwwwwwwww.w",".ww..ww.......ww....","ww.w.w.ww.....w.....","wwwwww.wwwwwwwwwwww.","..ww.w..w.w.w.....w.","wwwww.wwwwwww.wwww..","wwwwwww......wwwww.w","....................","wwwwwwwwwwwwwwwwwwww"],["wwwww+-wwwwwwwwww-ww","wwwwwwwwwwww+wwwwwww",".w.ww+wwww-+.w...w..","wwww.+ww-wwwww-www+w",".ww..ww..++...ww....","w-.w+w.w-.....w.....","wwwwww+wwwwwwwwwwww+","..--.w+?w.?+-.+...-.","wwwww.wwwwwww+wwww++","wwwwwww.+++++wwwww+w","+..+++.......++..+.+","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwwwwwwwwwwww","wwwwwwwwwwww+wwwwwww","+w.ww.-wwww+.w..+w..","wwww.+wwww-w-w-www.-",".w-..w-...+...-w....","--+w+-+-w...++w.....","wwwwww+wwwwwwwwwwww+",".+ww+-.+w+w+-+..++-.","wwwww.wwwwwww+wwww++","wwwwwww.+++++wwwww+w","++.++......+++.+....","wwwwwwwwwwwwwwwwwwww"],["wwwww+wwwww-wwwww-ww","wwwwwwwwwwww+wwwwwww","+w.-w+wwwww+.w..+-..","wwww..wwwwwwwwwwww+w",".ww..ww...+...-w....","w-+-+-+w-...+.w....+","wwwwww.wwwwwwwwwwww+",".+--.-..w+w+w+..++w.","wwwww.wwwwwww+ww-w++","wwwwwww..++++wwwww.w","++.+++.....+++.+....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwww-wwwww-ww","wwwwwwwwwwww+wwwwwww",".w+ww+wwwww+.w+..w..","wwww.+wwwwwwwwwwww+w",".w-..ww..++..+ww....","-w.-.-.w-.....-.++..","wwwwww.wwwwwwwwwwww+","..ww.w..w.w+w+....w.","wwwww.wwwwwww+wwww++","wwwwwww.+++.+wwwww+w","++++.+....++.+.+....","wwwwwwwwwwwwwwwwwwww"],["wwwww+-wwww-wwwww-ww","wwwwwwwwwwww+wwwwwww","+w+ww+wwwww+.w..+w..","ww-w.+wwwwwwwwwwww+w",".w-..ww..+.+..-w....","w-.-.-.-w...++w.....","wwwwww+wwwwwwwwwwww+","++-w.w..w+w+w+...+w.","wwwww.wwwwwww+wwww++","wwwwwww.+++++wwwww+w","++++.+.....+.++.....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwwwwwwwww-ww","wwwww-wwwwww+wwwwwww",".w+ww+wwwww+.w+..w..","wwww++wwww-ww--www+-",".w-..ww..++...-w....","--.w+-+-w...++w.....","wwwwww.wwwwwwww-www+","..ww.-..w.w+w+....w.","wwwww.wwwwwww+ww-w++","wwwwwww.+++++wwwww.w","+++++.....+++++.....","wwwwwwwwwwwwwwwwwwww"]]},{"size":138729,"wins":171,"scores":[18,20,11,17,8,6,20,5,19,19,8,20],"pair":[["wwwwww.wwwww---ww+ww","wwwww-wwwwwww-w--ww-",".-.----w--.-.w...w..","wwww+--w+wwwww+wwww-",".--..--..--...--....","-..---.-......-.....","www-w--w---ww-w--ww-",".....--?-.?-..-....?","ww-w-.w---w-----w--w","--ww---.------ww-w--","????????????????????","wwwww--ww-w--www----"],["wwwwww.wwww-w-www+ww","wwwww-wwwwwwwwwwwww-",".-.w----w-+-.w...w..","w-ww+www+wwwww+wwwww",".w-..--..w-...--....","w..--w+w......-.+++.","www-w-ww-www-wwww-w-",".....--?-.?-..-.....","wwwww.wwwwww--wwww--","www---w.--w------w--","-..---.......--..-.-","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwwwwwwwww+ww","wwwwwwwwwwww-wwwwwww",".w.ww-wwww+-.w...w..","wwww.-ww+wwwww+www-w",".ww..ww..--...ww....","w+.w-w.w+.....w.....","wwwwww-wwwwwwwwwwww-","..++.w-?w.?-+.-...+.","wwwww.wwwwwww-wwww--","wwwwwww.-----wwwww-w","-..---.......--..-.-","wwwwwwwwwwwwwwwwwwww"],["wwwwww.wwwwwwwwww.ww","wwwwwwwwwwwwwwwwwwww",".w.wwwwwww.w.w...w..","wwww.www.wwwww.wwwww",".ww..ww..ww...ww....","w..www.w......w.....","wwwwwwwwwwwwwwwwwwww",".....ww?w.?w..w.....","wwwww.wwwwwwwwwwwwww","wwwwwww.wwwwwwwwwwww","w..www.......ww..w.w","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwwwwwwwww+ww","wwwwwwwwwwwwwwwwwwww","+w.ww--www+w.w..+w..","wwww.www+w-w-w.www--",".w-..w-..-w...-w....","-.+ww-+-+...++w.....","wwwwwwwwwwwwwwwwwwww",".++++--?w+?w.+-.++..","wwwww.wwwwwwwwwwwwww","wwwwwww.wwwwwwwwwwww","w+.ww-.....++w-+.-.-","wwwwwwwwwwwwwwwwwwww"],["wwwwww+wwww-wwwww.ww","wwwwwwwwwwwwwwwwwwww","+w.-wwwwww+w.w..+-..","wwww.-ww+wwwww+wwwww",".ww..ww..-w...-w....","w.+-w-+w....+.w....+","wwwwww-wwwwwwwwwwwww",".+...--?w+?w++-.+++.","wwwww.wwwwwwwwww-www","wwwwwww.-wwwwwwwww-w","w+.www.....++w-+.-.-","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwww-wwwww.ww","wwwwwwwwwwwwwwwwwwww",".w+wwwwwww+w.w+..w..","wwww.www+wwwww+wwwww",".w-..ww..ww..+ww....","-+.---.w......-.++..","wwwwww-wwwwwwwwwwwww","..++.w-?w.?w++-...+.","wwwww.wwwwwwwwwwwwww","wwwwwww.www-wwwwwwww","w++w-w....++.w-+.-.-","wwwwwwwwwwwwwwwwwwww"],["wwwwww.wwww-wwwww.ww","wwwwwwwwwwwwwwwwwwww","+w+wwwwwww+w.w..+w..","ww-w.www+wwwww+wwwww",".w-..ww..w-+..-w....","w..---.-+...++w.....","wwwwwwwwwwwwwwwwwwww","++.+.w-?w+?w++-..++.","wwwww.wwwwwwwwwwwwww","wwwwwww.wwwwwwwwwwww","w++w-w.....+.ww..-.-","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwwwwwwwww.ww","wwwww-wwwwwwwwwwwwww",".w+wwwwwww+w.w+..w..","wwww+www+w-ww-.wwww-",".w-..ww..ww...-w....","-..ww-+-+...++w.....","wwwwww-wwwwwwww-wwww","..++.--?w.?w++-...+.","wwwww.wwwwwwwwww-www","wwwwwww.wwwwwwwwww-w","w++ww-....+++ww..-.-","wwwwwwwwwwwwwwwwwwww"]]},{"size":148431,"wins":175,"scores":[19,20,12,14,4,8,20,12,19,19,8,20],"pair":[["wwwww+-wwwww---wwwww","wwwww-wwwwwww-w--ww-","--.--..w----.w..-w..","wwww+--www+w+w+www+.",".-...-....-....-....","..---.-.-...---.....","www-w--w---ww-w--ww-",".----..-----.-..--.?","ww-w-.w---w-----w--w","--ww---.------ww-w--","????????????????????","wwwww--ww-w--www----"],["wwwww+-wwww-w-wwwwww","wwwww-wwwwwwwwwwwww-","--.w-..-w-w-.w..-w..","w-ww+wwwww+w+w+www++",".w...-...+-....-....","+.---+w+-...---.+++.","www-w-ww-www-wwww-w-",".----..-----.-..--..","wwwww.wwwwww--wwww--","www---w.--w------w--","--.--......---.-....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwwwwwwwwwwww","wwwwwwwwwwww-wwwwwww","-w.ww.+wwww-.w..-w..","wwww.-wwww+w+w+www.+",".w+..w+...-...+w....","++-w-+-+w...--w.....","wwwwww-wwwwwwwwwwww-",".-ww-+.-w-w-+-..--+.","wwwww.wwwwwww-wwww--","wwwwwww.-----wwwww-w","--.--......---.-....","wwwwwwwwwwwwwwwwwwww"],["wwwww+-wwwwwwwwww-ww","wwwwwwwwwwwwwwwwwwww","-w.ww++www-w.w..-w..","wwww.www-w+w+w.www++",".w+..w+..+w...+w....","+.-ww+-+-...--w.....","wwwwwwwwwwwwwwwwwwww",".----++?w-?w.-+.--..","wwwww.wwwwwwwwwwwwww","wwwwwww.wwwwwwwwwwww","w-.ww+.....--w+-.+.+","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwwwwwwwwwwww","wwwwwwwwwwwwwwwwwwww","ww.ww..wwwww.w..ww..","wwww.wwwww.w.w.www..",".w...w....w....w....","..www.w.w...www.....","wwwwwwwwwwwwwwwwwwww",".wwww..wwwww.w..ww..","wwwww.wwwwwwwwwwwwww","wwwwwww.wwwwwwwwwwww","ww.ww......www.w....","wwwwwwwwwwwwwwwwwwww"],["wwwww+wwwww-wwwww-ww","wwwwwwwwwwwwwwwwwwww","ww.-w++wwwww.w..w-..","wwww.-wwww+w+w+www++",".w+..w+...w....w....","+.w-w.w+-...w-w....+","wwwwww-wwwwwwwwwwwww",".w---..-wwww+w..ww+.","wwwww.wwwwwwwwww-www","wwwwwww.-wwwwwwwww-w","ww.ww+.....www.w....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwww-wwwww-ww","wwwwwwwwwwwwwwwwwwww","-w+ww++wwwww.w+.-w..","wwww.wwwww+w+w+www++",".w...w+..+w..++w....",".+---.-+-...---.++..","wwwwww-wwwwwwwwwwwww",".-ww-+.-w-ww+w..--+.","wwwww.wwwwwwwwwwwwww","wwwwwww.www-wwwwwwww","ww+w-+....+w-w.w....","wwwwwwwwwwwwwwwwwwww"],["wwwww+-wwww-wwwww-ww","wwwwwwwwwwwwwwwwwwww","ww+ww++wwwww.w..ww..","ww-w.wwwww+w+w+www++",".w...w+..+-+...w....","+.---.-.w...www.....","wwwwwwwwwwwwwwwwwwww","+w-w-+.-wwww+w..-w+.","wwwww.wwwwwwwwwwwwww","wwwwwww.wwwwwwwwwwww","ww+w-+.....w-w+-....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwwwwwwwww-ww","wwwww-wwwwwwwwwwwwww","-w+ww++wwwww.w+.-w..","wwww+wwwww.w+-.www+.",".w...w+..+w....w....","..-ww.w.w...www.....","wwwwww-wwwwwwww-wwww",".-ww-..-w-ww+w..--+.","wwwww.wwwwwwwwww-www","wwwwwww.wwwwwwwwww-w","ww+ww.....+www+-....","wwwwwwwwwwwwwwwwwwww"]]},{"size":148431,"wins":175,"scores":[18,20,12,18,6,8,19,10,18,17,9,20],"pair":[["wwwwww-wwww+---ww+ww","wwwww-wwwwwww-w--ww-","--..---w----.w..-+..","wwww+.-wwwwwwwwwwww-",".--..--...-....-....","-.-.-.--....-.-....-","www-w-.w---ww-w--ww-",".-......------..---?","ww-w-.w---w-----+--w","--ww---..-----ww-w.-","????????????????????","wwwww--ww-w--www----"],["wwwwww-wwww.w-www+ww","wwwww-wwwwwwwwwwwww-","--.+----w-w-.w..-+..","w-ww++wwwwwwwwwwwwww",".w-..--..+-....-....","w.-.-+ww....-.-.+++-","www-w-+w-www-wwww-w-",".-......------..---.","wwwww.wwwwww--ww+w--","www---w..-w------w.-","--.---.....---.-....","wwwwwwwwwwwwwwwwwwww"],["wwwww-wwwww+wwwww+ww","wwwwwwwwwwww-wwwwwww","-w.+w-wwwww-.w..-+..","wwww..wwwwwwwwwwww-w",".ww..ww...-...+w....","w+-+-+-w+...-.w....-","wwwwww.wwwwwwwwwwww-",".-++.+..w-w-w-..--w.","wwwww.wwwwwww-ww+w--","wwwwwww..----wwwww.w","--.---.....---.-....","wwwwwwwwwwwwwwwwwwww"],["wwwwww-wwww+wwwww.ww","wwwwwwwwwwwwwwwwwwww","-w.+wwwwww-w.w..-+..","wwww.+ww-wwwww-wwwww",".ww..ww..+w...+w....","w.-+w+-w....-.w....-","wwwwww+wwwwwwwwwwwww",".-...++?w-?w--+.---.","wwwww.wwwwwwwwww+www","wwwwwww.+wwwwwwwww+w","w-.www.....--w+-.+.+","wwwwwwwwwwwwwwwwwwww"],["wwwww-wwwww+wwwww+ww","wwwwwwwwwwwwwwwwwwww","ww.+w--wwwww.w..w+..","wwww.+wwww-w-w-www--",".w-..w-...w....w....","-.w+w.w-+...w+w....-","wwwwww+wwwwwwwwwwwww",".w+++..+wwww-w..ww-.","wwwww.wwwwwwwwww+www","wwwwwww.+wwwwwwwww+w","ww.ww-.....www.w....","wwwwwwwwwwwwwwwwwwww"],["wwwwwwwwwww.wwwww.ww","wwwwwwwwwwwwwwwwwwww","ww..wwwwwwww.w..w...","wwww..wwwwwwwwwwwwww",".ww..ww...w....w....","w.w.w.ww....w.w....w","wwwwww.wwwwwwwwwwwww",".w......wwwwww..www.","wwwww.wwwwwwwwww.www","wwwwwww..wwwwwwwww.w","ww.www.....www.w....","wwwwwwwwwwwwwwwwwwww"],["wwwww-wwwww.wwwww.ww","wwwwwwwwwwwwwwwwwwww","-w++wwwwwwww.w+.-+..","wwww.+wwwwwwwwwwwwww",".w-..ww..+w..++w....","-+-.-.-w....-.-.++.-","wwwwww.wwwwwwwwwwwww",".-++.+..w-wwww..--w.","wwwww.wwwwwwwwww+www","wwwwwww.+ww-wwwwww+w","ww+w-w....+w-w.w....","wwwwwwwwwwwwwwwwwwww"],["wwwwww-wwww.wwwww.ww","wwwwwwwwwwwwwwwwwwww","ww++wwwwwwww.w..w+..","ww-w.+wwwwwwwwwwwwww",".w-..ww..+-+...w....","w.-.-.--+...w+w....-","wwwwww+wwwwwwwwwwwww","+w.+.+..wwwwww..-ww.","wwwww.wwwwwwwwww+www","wwwwwww.+wwwwwwwww+w","ww+w-w.....w-w+-....","wwwwwwwwwwwwwwwwwwww"],["wwwww-wwwww+wwwww.ww","wwwww-wwwwwwwwwwwwww","-w++wwwwwwww.w+.-+..","wwww++wwww-ww--wwww-",".w-..ww..+w....w....","-.-+w.w-+...w+w....-","wwwwww.wwwwwwww-wwww",".-++....w-wwww..--w.","wwwww.wwwwwwwwww.www","wwwwwww.+wwwwwwwww.w","ww+ww-....+www+-....","wwwwwwwwwwwwwwwwwwww"]]},{"size":143183,"wins":176,"scores":[17,20,14,19,8,4,19,9,19,18,9,20],"pair":[["wwwww+-wwww+---ww+ww","wwwww-wwwwwww-w--ww-",".------w----.w-..w..","wwww+--wwwwwwwwwwww-",".-...--..--..---....",".-.....-........--..","www-w-.w---ww-w--ww-","..--.-..-.----....-?","ww-w-.w---w-----w--w","--ww---.---.--ww-w--","????????????????????","wwwww--ww-w--www----"],["wwwww+-wwww.w-www+ww","wwwww-wwwwwwwwwwwww-",".--w----w-w-.w-..w..","w-ww+wwwwwwwwwwwwwww",".w...--..w-..---....","+-...++w........ww+.","www-w-+w-www-wwww-w-","..--.-..-.----....-.","wwwww.wwwwww--wwww--","www---w.--w.-----w--","----.-....--.-.-....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwww+wwwww+ww","wwwwwwwwwwww-wwwwwww",".w-ww-wwwww-.w-..w..","wwww.-wwwwwwwwwwww-w",".w+..ww..--..-ww....","+w.+.+.w+.....+.--..","wwwwww.wwwwwwwwwwww-","..ww.w..w.w-w-....w.","wwwww.wwwwwww-wwww--","wwwwwww.---.-wwwww-w","----.-....--.-.-....","wwwwwwwwwwwwwwwwwwww"],["wwwww+-wwww+wwwww.ww","wwwwwwwwwwwwwwwwwwww",".w-wwwwwww-w.w-..w..","wwww.www-wwwww-wwwww",".w+..ww..ww..-ww....","+-.+++.w......+.--..","wwwwww+wwwwwwwwwwwww","..--.w+?w.?w--+...-.","wwwww.wwwwwwwwwwwwww","wwwwwww.www+wwwwwwww","w--w+w....--.w+-.+.+","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwww+wwwww+ww","wwwwwwwwwwwwwwwwwwww","+w-ww--wwwww.w-.+w..","wwww.wwwww-w-w-www--",".w...w-..-w..--w....",".-+++.+-+...+++.--..","wwwwww+wwwwwwwwwwwww",".+ww+-.+w+ww-w..++-.","wwwww.wwwwwwwwwwwwww","wwwwwww.www+wwwwwwww","ww-w+-....-w+w.w....","wwwwwwwwwwwwwwwwwwww"],["wwwww+wwwww.wwwww.ww","wwwwwwwwwwwwwwwwwwww","+w--wwwwwwww.w-.+-..","wwww.-wwwwwwwwwwwwww",".w+..ww..-w..--w....","+-+.+.+w....+.+.--.+","wwwwww.wwwwwwwwwwwww",".+--.-..w+wwww..++w.","wwwww.wwwwwwwwww-www","wwwwwww.-ww+wwwwww-w","ww-w+w....-w+w.w....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwww.wwwww.ww","wwwwwwwwwwwwwwwwwwww",".wwwwwwwwwww.ww..w..","wwww.wwwwwwwwwwwwwww",".w...ww..ww..www....",".w.....w........ww..","wwwwww.wwwwwwwwwwwww","..ww.w..w.wwww....w.","wwwww.wwwwwwwwwwwwww","wwwwwww.www.wwwwwwww","wwww.w....ww.w.w....","wwwwwwwwwwwwwwwwwwww"],["wwwww+-wwww.wwwww.ww","wwwwwwwwwwwwwwwwwwww","+wwwwwwwwwww.w-.+w..","ww-w.wwwwwwwwwwwwwww",".w...ww..w-+.--w....","+-.....-+...+++.--..","wwwwww+wwwwwwwwwwwww","++-w.w..w+wwww...+w.","wwwww.wwwwwwwwwwwwww","wwwwwww.www+wwwwwwww","wwww.w....-w.w+-....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwww+wwwww.ww","wwwww-wwwwwwwwwwwwww",".wwwwwwwwwww.ww..w..","wwww+wwwww-ww--wwww-",".w...ww..ww..--w....",".-.++.+-+...+++.--..","wwwwww.wwwwwwww-wwww","..ww.-..w.wwww....w.","wwwww.wwwwwwwwww-www","wwwwwww.www+wwwwww-w","wwww+-....ww+w+-....","wwwwwwwwwwwwwwwwwwww"]]},{"size":60225,"wins":179,"scores":[17,20,15,18,6,5,20,12,19,19,8,20],"pair":[["wwwwww.wwww+---ww+ww","wwwww-wwwwwww-w--ww-","-------w----.w..-w..","ww+w+--wwwwwwwwwwww-",".-...--..-.-...-....","-.......-...---.....","www-w--w---ww-w--ww-","--.-.-..------...--?","ww-w-.w---w-----w--w","--ww---.------ww-w--","????????????????????","wwwww--ww-w--www----"],["wwwwww.wwww.w-www+ww","wwwww-wwwwwwwwwwwww-","---w----w-w-.w..-w..","w-+w+wwwwwwwwwwwwwww",".w...--..w.-...-....","w....+++-...---.+++.","www-w-ww-www-wwww-w-","--.-.-..------...--.","wwwww.wwwwww--wwww--","www---w.--w------w--","----.-.....-.--.....","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwww+wwwww+ww","wwwwwwwwwwww-wwwwwww","-w-ww-wwwww-.w..-w..","ww+w.-wwwwwwwwwwww-w",".w+..ww..-.-..+w....","w+.+.+.+w...--w.....","wwwwww-wwwwwwwwwwww-","--+w.w..w-w-w-...-w.","wwwww.wwwwwww-wwww--","wwwwwww.-----wwwww-w","----.-.....-.--.....","wwwwwwwwwwwwwwwwwwww"],["wwwwww.wwww+wwwww.ww","wwwwwwwwwwwwwwwwwwww","-w-wwwwwww-w.w..-w..","ww+w.www-wwwww-wwwww",".w+..ww..w+-..+w....","w..+++.+-...--w.....","wwwwwwwwwwwwwwwwwwww","--.-.w+?w-?w--+..--.","wwwww.wwwwwwwwwwwwww","wwwwwww.wwwwwwwwwwww","w--w+w.....-.ww..+.+","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwww+wwwww+ww","wwwwwwwwwwwwwwwwwwww","ww-ww--wwwww.w..ww..","ww+w.wwwww-w-w-www--",".w...w-..-+-...w....","-.+++.+.w...www.....","wwwwwwwwwwwwwwwwwwww","-w+w+-.+wwww-w..+w-.","wwwww.wwwwwwwwwwwwww","wwwwwww.wwwwwwwwwwww","ww-w+-.....w+w-+....","wwwwwwwwwwwwwwwwwwww"],["wwwwww+wwww.wwwww.ww","wwwwwwwwwwwwwwwwwwww","ww--wwwwwwww.w..w-..","ww+w.-wwwwwwwwwwwwww",".w+..ww..-+-...w....","w.+.+.++-...w-w....+","wwwwww-wwwwwwwwwwwww","-w.-.-..wwwwww..+ww.","wwwww.wwwwwwwwww-www","wwwwwww.-wwwwwwwww-w","ww-w+w.....w+w-+....","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwww.wwwww.ww","wwwwwwwwwwwwwwwwwwww","-wwwwwwwwwww.w+.-w..","ww+w.wwwwwwwwwwwwwww",".w...ww..w+-.++w....","-+.....+-...---.++..","wwwwww-wwwwwwwwwwwww","--+w.w..w-wwww...-w.","wwwww.wwwwwwwwwwwwww","wwwwwww.www-wwwwwwww","wwww.w....+w.w-+....","wwwwwwwwwwwwwwwwwwww"],["wwwwww.wwww.wwwww.ww","wwwwwwwwwwwwwwwwwwww","wwwwwwwwwwww.w..ww..","ww.w.wwwwwwwwwwwwwww",".w...ww..w.w...w....","w.......w...www.....","wwwwwwwwwwwwwwwwwwww","ww.w.w..wwwwww...ww.","wwwww.wwwwwwwwwwwwww","wwwwwww.wwwwwwwwwwww","wwww.w.....w.ww.....","wwwwwwwwwwwwwwwwwwww"],["wwwww-+wwww+wwwww.ww","wwwww-wwwwwwwwwwwwww","-wwwwwwwwwww.w+.-w..","ww+w+wwwww-ww--wwww-",".w...ww..w+-...w....","-..++.+.w...www.....","wwwwww-wwwwwwww-wwww","--+w.-..w-wwww...-w.","wwwww.wwwwwwwwww-www","wwwwwww.wwwwwwwwww-w","wwww+-....+w+ww.....","wwwwwwwwwwwwwwwwwwww"]]},{"size":60225,"wins":172,"scores":[18,19,14,16,6,7,18,8,18,18,10,20],"pair":[["wwwww+-wwwww---ww+ww","wwwww.wwwwwww-w--ww-",".------w----.w-..w..","wwwww--www+ww++wwww.",".-...--..--....-....","...--.-.-...---.....","www-w-.w---ww-w.-ww-","..--....-.----....-?","ww-w-.w---w-----+--w","--ww---.------ww-w.-","????????????????????","wwwww--ww-w--www----"],["wwwww+-wwww-w-www+ww","wwwww.wwwwwwwwwwwww-",".--w----w-w-.w-..w..","w-wwwwwwww+ww++wwww+",".w...--..w-....-....","+..--+w+-...---.+++.","www-w-+w-www-ww+w-w-","..--....-.----....-.","wwwww.wwwwww--ww+w--","www---w.--w------w.-","-----.....-----.....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwwwwwwwww+ww","wwwww+wwwwww-wwwwwww",".w-ww-wwwww-.w-..w..","wwww--wwww+ww++www-+",".w+..ww..--...+w....","++.w-+-+w...--w.....","wwwwww.wwwwwwww+www-","..ww.+..w.w-w-....w.","wwwww.wwwwwww-ww+w--","wwwwwww.-----wwwww.w","-----.....-----.....","wwwwwwwwwwwwwwwwwwww"],["wwwww+-wwwwwwwwww.ww","wwwww+wwwwwwwwwwwwww",".w-wwwwwww-w.w-..w..","wwww-www-w+ww+.wwww+",".w+..ww..ww...+w....","+..ww+-+-...--w.....","wwwwww+wwwwwwww+wwww","..--.++?w.?w--+...-.","wwwww.wwwwwwwwww+www","wwwwwww.wwwwwwwwww+w","w--ww+....---ww..+.+","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwwwwwwwww+ww","wwwww+wwwwwwwwwwwwww","+w-ww--wwwww.w-.+w..","wwww-wwwww.w-+.www-.",".w...w-..-w....w....","..+ww.w.w...www.....","wwwwww+wwwwwwww+wwww",".+ww+..+w+ww-w..++-.","wwwww.wwwwwwwwww+www","wwwwwww.wwwwwwwwww+w","ww-ww.....-www-+....","wwwwwwwwwwwwwwwwwwww"],["wwwww+wwwww-wwwww.ww","wwwww+wwwwwwwwwwwwww","+w--wwwwwwww.w-.+-..","wwww--wwww+ww++wwww+",".w+..ww..-w....w....","+.+-w.w+-...w-w....+","wwwwww.wwwwwwww+wwww",".+--....w+wwww..++w.","wwwww.wwwwwwwwww.www","wwwwwww.-wwwwwwwww.w","ww-ww+....-www-+....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwww-wwwww.ww","wwwww+wwwwwwwwwwwwww",".wwwwwwwwwww.ww..w..","wwww-wwwww+ww++wwww+",".w...ww..ww..++w....",".+.--.-+-...---.++..","wwwwww.wwwwwwww+wwww","..ww.+..w.wwww....w.","wwwww.wwwwwwwwww+www","wwwwwww.www-wwwwww+w","wwww-+....ww-w-+....","wwwwwwwwwwwwwwwwwwww"],["wwwww+-wwww-wwwww.ww","wwwww+wwwwwwwwwwwwww","+wwwwwwwwwww.w-.+w..","ww-w-wwwww+ww++wwww+",".w...ww..w-+...w....","+..--.-.w...www.....","wwwwww+wwwwwwww+wwww","++-w.+..w+wwww...+w.","wwwww.wwwwwwwwww+www","wwwwwww.wwwwwwwwww+w","wwww-+....-w-ww.....","wwwwwwwwwwwwwwwwwwww"],["wwwww.wwwwwwwwwww.ww","wwwww.wwwwwwwwwwwwww",".wwwwwwwwwww.ww..w..","wwwwwwwwww.ww..wwww.",".w...ww..ww....w....","...ww.w.w...www.....","wwwwww.wwwwwwww.wwww","..ww....w.wwww....w.","wwwww.wwwwwwwwww.www","wwwwwww.wwwwwwwwww.w","wwwww.....wwwww.....","wwwwwwwwwwwwwwwwwwww"]]}]</script>
+    </section>
+    <section>
+      <h2>Source accounting</h2>
+      <p>Panels follow ledger order. Size is the raw UTF-8 byte count of the policy source. The byte change is relative to the preceding full panel. Open a revision for its full hashes.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Panel results and source revisions">
+      <table><thead><tr><th>Panel</th><th>Source phase</th><th>Bytes</th><th>Δ bytes</th>
+        <th>Wins / scheduled</th><th>Missing</th><th>Status</th><th>Revision</th></tr></thead>
+        <tbody><tr>
+          <th scope="row">P01</th>
+          <td><i class="dot expand"></i>Expansion</td>
+          <td>50,225</td><td>—</td>
+          <td>84 / 240 <small>35%</small></td>
+          <td>21</td><td>Incomplete</td>
+          <td><details><summary>fd20ba1e6</summary>
+            <strong>Commit SHA</strong><code>fd20ba1e673816c4a51d3628ce9c0d2914c327a8</code>
+            <strong>Policy SHA-256</strong><code>4f39f092ae60214247db40207054beb2e6e14e8f00eb71525224ea0b3a1bff12</code>
+          </details></td></tr><tr>
+          <th scope="row">P02</th>
+          <td><i class="dot expand"></i>Expansion</td>
+          <td>95,994</td><td>+45,769</td>
+          <td>123 / 240 <small>51.25%</small></td>
+          <td>0</td><td>Complete</td>
+          <td><details><summary>e5f127b88</summary>
+            <strong>Commit SHA</strong><code>e5f127b8897f23f7d10eb7ee302e9f05b8f8fb93</code>
+            <strong>Policy SHA-256</strong><code>f2620ba63c577f797d26daa5eef2ff208480bf972a3dc49c5ca40b971c2b5ba9</code>
+          </details></td></tr><tr>
+          <th scope="row">P03</th>
+          <td><i class="dot expand"></i>Expansion</td>
+          <td>126,760</td><td>+30,766</td>
+          <td>152 / 240 <small>63.33%</small></td>
+          <td>0</td><td>Complete</td>
+          <td><details><summary>18354847f</summary>
+            <strong>Commit SHA</strong><code>18354847fb8c2b00232d3a81a6f76e74dd94619c</code>
+            <strong>Policy SHA-256</strong><code>3ab5f78a0665fd347958cf32d9980ce1ce6047a07449105df4de654a1ba7c5f7</code>
+          </details></td></tr><tr>
+          <th scope="row">P04</th>
+          <td><i class="dot expand"></i>Expansion</td>
+          <td>138,729</td><td>+11,969</td>
+          <td>171 / 240 <small>71.25%</small></td>
+          <td>2</td><td>Incomplete</td>
+          <td><details><summary>504c2ddfa</summary>
+            <strong>Commit SHA</strong><code>504c2ddfab7bb7e26e62678a3467c93e57bf6bd5</code>
+            <strong>Policy SHA-256</strong><code>bb75780ee4d418edd510c924b119678365b0c95bd50b2a575e472da70f9453bf</code>
+          </details></td></tr><tr>
+          <th scope="row">P05</th>
+          <td><i class="dot expand"></i>Expansion</td>
+          <td>148,431</td><td>+9,702</td>
+          <td>175 / 240 <small>72.92%</small></td>
+          <td>0</td><td>Complete</td>
+          <td><details><summary>e255c53b4</summary>
+            <strong>Commit SHA</strong><code>e255c53b469ad07f2501f7c2f5f4b7518b0a6d7e</code>
+            <strong>Policy SHA-256</strong><code>a5abebd3746807e3a7a760d8c983bf617b0e859f8ceeee8fb86e7489d237b2ae</code>
+          </details></td></tr><tr>
+          <th scope="row">P06</th>
+          <td><i class="dot repeat"></i>Repeat</td>
+          <td>148,431</td><td>0</td>
+          <td>175 / 240 <small>72.92%</small></td>
+          <td>0</td><td>Complete</td>
+          <td><details><summary>bfcc67321</summary>
+            <strong>Commit SHA</strong><code>bfcc6732167913ab4a1e520a228136026782448f</code>
+            <strong>Policy SHA-256</strong><code>a5abebd3746807e3a7a760d8c983bf617b0e859f8ceeee8fb86e7489d237b2ae</code>
+          </details></td></tr><tr>
+          <th scope="row">P07</th>
+          <td><i class="dot algorithmic"></i>Algorithmic compression</td>
+          <td>143,183</td><td>−5,248</td>
+          <td>176 / 240 <small>73.33%</small></td>
+          <td>0</td><td>Complete</td>
+          <td><details><summary>cd9ea0c45</summary>
+            <strong>Commit SHA</strong><code>cd9ea0c45cc1c4ee50b4462ef8527899f34e36b7</code>
+            <strong>Policy SHA-256</strong><code>bbe62bb472f37c95cdb856ca4931df2eb85cf2d7ddbc0f215bbc089eb5983734</code>
+          </details></td></tr><tr>
+          <th scope="row">P08</th>
+          <td><i class="dot formatting"></i>Formatting compression</td>
+          <td>60,225</td><td>−82,958</td>
+          <td>179 / 240 <small>74.58%</small></td>
+          <td>0</td><td>Frontier</td>
+          <td><details><summary>553d5e9f8</summary>
+            <strong>Commit SHA</strong><code>553d5e9f8aa204cd5ecbc84248eabc58a1816cad</code>
+            <strong>Policy SHA-256</strong><code>50f00402c61f255b7c371a1a611aeafb579f76355444a6bf3f1745019aa39501</code>
+          </details></td></tr><tr>
+          <th scope="row">P09</th>
+          <td><i class="dot repeat"></i>Repeat</td>
+          <td>60,225</td><td>0</td>
+          <td>172 / 240 <small>71.67%</small></td>
+          <td>0</td><td>Complete</td>
+          <td><details><summary>553d5e9f8</summary>
+            <strong>Commit SHA</strong><code>553d5e9f8aa204cd5ecbc84248eabc58a1816cad</code>
+            <strong>Policy SHA-256</strong><code>50f00402c61f255b7c371a1a611aeafb579f76355444a6bf3f1745019aa39501</code>
+          </details></td></tr></tbody>
+      </table></div>
+      <p><small>Missing slots count as failures in the scheduled score. Eligibility requires every slot to be reported and every run to finish. Partial task sweeps are omitted.</small></p>
+    </section>
+    <script>
+"use strict";
+const data = JSON.parse(document.getElementById("measurements").textContent);
+const first = document.getElementById("first");
+const second = document.getElementById("second");
+const key = {
+  "+": ["gain", "+", "Gained"], "-": ["loss", "−", "Lost"],
+  "w": ["kept", "●", "Kept win"], ".": ["miss", "·", "Both missed"],
+  "?": ["skip", "?", "Missing in at least one panel"]
+};
+const signed = n => (n > 0 ? "+" : "") + n.toLocaleString("en-US");
+function change() {
+  const a = data[first.value], b = data[second.value];
+  document.querySelectorAll(".direct button").forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.a === first.value && button.dataset.b === second.value));
+  });
+  const slots = a.pair[second.value];
+  const count = (s, k) => s.split(k).length - 1;
+  const all = slots.join("");
+  const fields = [
+    [signed(b.size - a.size), "Bytes · B − A"],
+    [signed(b.wins - a.wins), "Total wins · B − A"],
+    [count(all, "+"), "Wins gained"],
+    [count(all, "-"), "Wins lost"],
+    [all.length - count(all, "?"), "Matched slots"],
+    [count(all, "?"), "Unpaired slots"]
+  ];
+  const summary = document.getElementById("summary");
+  summary.replaceChildren();
+  for (const [value, caption] of fields) {
+    const card = document.createElement("span");
+    const label = document.createElement("small");
+    label.textContent = caption;
+    card.append(String(value), label);
+    summary.append(card);
+  }
+  const rows = document.getElementById("comparison").tBodies[0].rows;
+  slots.forEach((s, i) => {
+    const cells = rows[i].cells;
+    const n = s.length - count(s, "?");
+    cells[1].textContent = a.scores[i] + " / 20";
+    cells[2].textContent = b.scores[i] + " / 20";
+    cells[3].textContent = n ? count(s, "+") : "—";
+    cells[4].textContent = n ? count(s, "-") : "—";
+    cells[5].textContent = n + " / 20";
+    cells[6].replaceChildren();
+    Array.from(s).forEach((c, j) => {
+      const box = document.createElement("i");
+      const [css, symbol, meaning] = key[c];
+      box.className = css;
+      box.textContent = symbol;
+      box.title = "Slot " + (j+1) + " · " + meaning;
+      box.setAttribute("role", "img");
+      box.setAttribute("aria-label", box.title);
+      cells[6].append(box);
+    });
+  });
+}
+document.querySelectorAll(".direct button").forEach(button => {
+  button.onclick = () => {
+    first.value = button.dataset.a;
+    second.value = button.dataset.b;
+    change();
+  };
+});
+first.onchange = second.onchange = change;
+document.getElementById("swap").onclick = () => {
+  [first.value, second.value] = [second.value, first.value];
+  change();
+};
+change();
+</script>
+    <footer><p>This report covers clean Seed 0 development only. Sealed evaluation has no score here.</p></footer>
+</main></body></html>

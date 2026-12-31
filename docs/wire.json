@@ -1,0 +1,17 @@
+{
+  "batches": 24,
+  "calls": 480,
+  "corpus": "3e4ae539db183090938d356e567f5241f27d0e2918205e71a7def01ddb2f3127",
+  "dry_runs": 12,
+  "freeze": "fce00c8fb861207ece539e18923495cba419de1a0291234f2321a432cb9ef325",
+  "output": "cab66c64ee4487ecfa3cf9b020cf5c838bf760d404cbe67904fe36f817d2b556",
+  "pins": {
+    "XPolicyLab/client_server/ws/model_client.py": "4d6e225ae5f577d862366350dca8742e91dd9527d6e76b8b2a6d48c991212d67",
+    "XPolicyLab/client_server/ws/model_server.py": "7e37608a60a037ce92243b8c7b759051774d615e629aaa92af0adacff5f9b58f",
+    "XPolicyLab/utils/process_data.py": "6c0b7d83ee5861499aeac01406206127b297a6d002f8c1949fae3b23a9942b81",
+    "scripts/robodojo.sh": "411f17520d2c69df304a582f589b0fd13b2a48429fc5b1a029589f2b453b293b"
+  },
+  "policy": "c31c613c5092d263909498bce5927557532acf67040265dfc12d2401ec5b740a",
+  "rows": 9400,
+  "views": 240
+}

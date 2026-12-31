@@ -1,0 +1,576 @@
+[
+  {
+    "command_sha256": [
+      "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87",
+      "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87"
+    ],
+    "compared_calls": 17349,
+    "complete": 80,
+    "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+    "different": 0,
+    "frames": 18189,
+    "per_task": {
+      "arrange_largest_number": {
+        "complete": 1,
+        "different": 0,
+        "total": 32
+      },
+      "fold_clothes": {
+        "complete": 0,
+        "different": 0,
+        "total": 23
+      },
+      "hang_mugs": {
+        "complete": 19,
+        "different": 0,
+        "total": 65
+      },
+      "make_toast": {
+        "complete": 15,
+        "different": 0,
+        "total": 53
+      },
+      "pack_objects_into_box": {
+        "complete": 10,
+        "different": 0,
+        "total": 54
+      },
+      "pour_liquid_into_cup": {
+        "complete": 3,
+        "different": 0,
+        "total": 29
+      },
+      "push_T": {
+        "complete": 1,
+        "different": 0,
+        "total": 17
+      },
+      "sort_nesting_dolls_by_size": {
+        "complete": 5,
+        "different": 0,
+        "total": 59
+      },
+      "stack_blocks": {
+        "complete": 0,
+        "different": 0,
+        "total": 11
+      },
+      "stack_bowls": {
+        "complete": 0,
+        "different": 0,
+        "total": 26
+      },
+      "store_laptop_and_headphones": {
+        "complete": 10,
+        "different": 0,
+        "total": 86
+      },
+      "sweep_blocks": {
+        "complete": 16,
+        "different": 0,
+        "total": 56
+      }
+    },
+    "policy_sha256": [
+      "a5abebd3746807e3a7a760d8c983bf617b0e859f8ceeee8fb86e7489d237b2ae",
+      "9eacd3c10b0110b7e43aa65e70b1cd12c12402a08f96822b496c8b916e9ed57e"
+    ],
+    "rows": [
+      311936,
+      311936
+    ],
+    "total": 511
+  },
+  {
+    "command_sha256": [
+      "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87",
+      "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87"
+    ],
+    "compared_calls": 17349,
+    "complete": 80,
+    "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+    "different": 0,
+    "frames": 18189,
+    "per_task": {
+      "arrange_largest_number": {
+        "complete": 1,
+        "different": 0,
+        "total": 32
+      },
+      "fold_clothes": {
+        "complete": 0,
+        "different": 0,
+        "total": 23
+      },
+      "hang_mugs": {
+        "complete": 19,
+        "different": 0,
+        "total": 65
+      },
+      "make_toast": {
+        "complete": 15,
+        "different": 0,
+        "total": 53
+      },
+      "pack_objects_into_box": {
+        "complete": 10,
+        "different": 0,
+        "total": 54
+      },
+      "pour_liquid_into_cup": {
+        "complete": 3,
+        "different": 0,
+        "total": 29
+      },
+      "push_T": {
+        "complete": 1,
+        "different": 0,
+        "total": 17
+      },
+      "sort_nesting_dolls_by_size": {
+        "complete": 5,
+        "different": 0,
+        "total": 59
+      },
+      "stack_blocks": {
+        "complete": 0,
+        "different": 0,
+        "total": 11
+      },
+      "stack_bowls": {
+        "complete": 0,
+        "different": 0,
+        "total": 26
+      },
+      "store_laptop_and_headphones": {
+        "complete": 10,
+        "different": 0,
+        "total": 86
+      },
+      "sweep_blocks": {
+        "complete": 16,
+        "different": 0,
+        "total": 56
+      }
+    },
+    "policy_sha256": [
+      "bbe62bb472f37c95cdb856ca4931df2eb85cf2d7ddbc0f215bbc089eb5983734",
+      "50f00402c61f255b7c371a1a611aeafb579f76355444a6bf3f1745019aa39501"
+    ],
+    "rows": [
+      311936,
+      311936
+    ],
+    "total": 511
+  },
+  {
+    "command_sha256": [
+      "15948b43a5b5ad65dc0bcdfb80b1cb09b000603a32143bf82b3e57f4b1c759f1",
+      "9dbcd0193b59109547e83d025463bb06435620f98541f567046c855a295871a6"
+    ],
+    "compared_calls": 10091,
+    "complete": 39,
+    "corpus_sha256": "031f9f3480323d68cfcd112f3c23f123781aee07e72c4b84cb8fe0495b5a7839",
+    "different": 97,
+    "frames": 10529,
+    "per_task": {
+      "arrange_largest_number": {
+        "complete": 0,
+        "different": 24,
+        "total": 26
+      },
+      "fold_clothes": {
+        "complete": 0,
+        "different": 0,
+        "total": 20
+      },
+      "hang_mugs": {
+        "complete": 15,
+        "different": 6,
+        "total": 35
+      },
+      "make_toast": {
+        "complete": 6,
+        "different": 6,
+        "total": 35
+      },
+      "pack_objects_into_box": {
+        "complete": 1,
+        "different": 2,
+        "total": 33
+      },
+      "pour_liquid_into_cup": {
+        "complete": 3,
+        "different": 0,
+        "total": 23
+      },
+      "push_T": {
+        "complete": 0,
+        "different": 0,
+        "total": 11
+      },
+      "sort_nesting_dolls_by_size": {
+        "complete": 6,
+        "different": 0,
+        "total": 47
+      },
+      "stack_blocks": {
+        "complete": 0,
+        "different": 0,
+        "total": 11
+      },
+      "stack_bowls": {
+        "complete": 0,
+        "different": 0,
+        "total": 20
+      },
+      "store_laptop_and_headphones": {
+        "complete": 4,
+        "different": 41,
+        "total": 50
+      },
+      "sweep_blocks": {
+        "complete": 4,
+        "different": 18,
+        "total": 35
+      }
+    },
+    "policy_sha256": [
+      "3ab5f78a0665fd347958cf32d9980ce1ce6047a07449105df4de654a1ba7c5f7",
+      "245d109889d220e0f2b053878fd12c4b82fcff5f5c7c87f79421b08c36da9d13"
+    ],
+    "rows": [
+      182272,
+      183719
+    ],
+    "total": 346
+  },
+  {
+    "command_sha256": [
+      "00851e98d78e1aa33c87b742a3e0842f5af2d7a6328f294ad5100b5b63bdd7f0",
+      "e3910cad9448f01af609026da114961c486ccc68c92cb3e349b26bf9267487b2"
+    ],
+    "compared_calls": 13084,
+    "complete": 38,
+    "corpus_sha256": "2ff17b332fe4ccfed79efb89fb2b26c7d748522df81ab32e85848b4cd5686d4b",
+    "different": 185,
+    "frames": 13648,
+    "per_task": {
+      "arrange_largest_number": {
+        "complete": 0,
+        "different": 30,
+        "total": 32
+      },
+      "fold_clothes": {
+        "complete": 0,
+        "different": 0,
+        "total": 20
+      },
+      "hang_mugs": {
+        "complete": 8,
+        "different": 30,
+        "total": 47
+      },
+      "make_toast": {
+        "complete": 7,
+        "different": 9,
+        "total": 38
+      },
+      "pack_objects_into_box": {
+        "complete": 4,
+        "different": 18,
+        "total": 45
+      },
+      "pour_liquid_into_cup": {
+        "complete": 3,
+        "different": 2,
+        "total": 26
+      },
+      "push_T": {
+        "complete": 1,
+        "different": 12,
+        "total": 14
+      },
+      "sort_nesting_dolls_by_size": {
+        "complete": 5,
+        "different": 13,
+        "total": 56
+      },
+      "stack_blocks": {
+        "complete": 0,
+        "different": 0,
+        "total": 11
+      },
+      "stack_bowls": {
+        "complete": 0,
+        "different": 0,
+        "total": 23
+      },
+      "store_laptop_and_headphones": {
+        "complete": 3,
+        "different": 57,
+        "total": 62
+      },
+      "sweep_blocks": {
+        "complete": 7,
+        "different": 14,
+        "total": 47
+      }
+    },
+    "policy_sha256": [
+      "3ab5f78a0665fd347958cf32d9980ce1ce6047a07449105df4de654a1ba7c5f7",
+      "bb75780ee4d418edd510c924b119678365b0c95bd50b2a575e472da70f9453bf"
+    ],
+    "rows": [
+      238096,
+      240389
+    ],
+    "total": 421
+  },
+  {
+    "command_sha256": [
+      "2debdb7611457ed17ab12c1d9fe1de12f3b42b4a748497fcb451f44b7d9f0640",
+      "606bf318fe1b48530fde9ed1d0f69bf5bef59f4ccf19c492537ffc9373f4c4ab"
+    ],
+    "compared_calls": 15499,
+    "complete": 52,
+    "corpus_sha256": "3723e4a71f25482e6c7797d7a65ab50a91ddb731617b9b0a525d28f888052d60",
+    "different": 117,
+    "frames": 16182,
+    "per_task": {
+      "arrange_largest_number": {
+        "complete": 1,
+        "different": 0,
+        "total": 32
+      },
+      "fold_clothes": {
+        "complete": 0,
+        "different": 0,
+        "total": 23
+      },
+      "hang_mugs": {
+        "complete": 12,
+        "different": 5,
+        "total": 53
+      },
+      "make_toast": {
+        "complete": 13,
+        "different": 28,
+        "total": 47
+      },
+      "pack_objects_into_box": {
+        "complete": 5,
+        "different": 7,
+        "total": 48
+      },
+      "pour_liquid_into_cup": {
+        "complete": 3,
+        "different": 0,
+        "total": 29
+      },
+      "push_T": {
+        "complete": 1,
+        "different": 0,
+        "total": 17
+      },
+      "sort_nesting_dolls_by_size": {
+        "complete": 5,
+        "different": 0,
+        "total": 59
+      },
+      "stack_blocks": {
+        "complete": 0,
+        "different": 0,
+        "total": 11
+      },
+      "stack_bowls": {
+        "complete": 0,
+        "different": 0,
+        "total": 26
+      },
+      "store_laptop_and_headphones": {
+        "complete": 0,
+        "different": 68,
+        "total": 77
+      },
+      "sweep_blocks": {
+        "complete": 12,
+        "different": 9,
+        "total": 50
+      }
+    },
+    "policy_sha256": [
+      "bb75780ee4d418edd510c924b119678365b0c95bd50b2a575e472da70f9453bf",
+      "a5abebd3746807e3a7a760d8c983bf617b0e859f8ceeee8fb86e7489d237b2ae"
+    ],
+    "rows": [
+      277427,
+      277701
+    ],
+    "total": 472
+  },
+  {
+    "command_sha256": [
+      "c109e556d80bc4c5af6a82783f6ef73f63675192ef3c6776c339d55e990b4939",
+      "26dc438dfe3ec7327550c2cbc7d14ac5b7bee477b77eb652e772fcbf6914167f"
+    ],
+    "compared_calls": 16276,
+    "complete": 69,
+    "corpus_sha256": "2c39e54b8824cb68c2a281a628a45faf0e0ed64eb05e62a545d70e3f49138370",
+    "different": 63,
+    "frames": 17103,
+    "per_task": {
+      "arrange_largest_number": {
+        "complete": 1,
+        "different": 0,
+        "total": 32
+      },
+      "fold_clothes": {
+        "complete": 0,
+        "different": 0,
+        "total": 23
+      },
+      "hang_mugs": {
+        "complete": 16,
+        "different": 0,
+        "total": 59
+      },
+      "make_toast": {
+        "complete": 14,
+        "different": 0,
+        "total": 50
+      },
+      "pack_objects_into_box": {
+        "complete": 8,
+        "different": 0,
+        "total": 51
+      },
+      "pour_liquid_into_cup": {
+        "complete": 3,
+        "different": 0,
+        "total": 29
+      },
+      "push_T": {
+        "complete": 1,
+        "different": 0,
+        "total": 17
+      },
+      "sort_nesting_dolls_by_size": {
+        "complete": 5,
+        "different": 0,
+        "total": 59
+      },
+      "stack_blocks": {
+        "complete": 0,
+        "different": 0,
+        "total": 11
+      },
+      "stack_bowls": {
+        "complete": 0,
+        "different": 0,
+        "total": 26
+      },
+      "store_laptop_and_headphones": {
+        "complete": 8,
+        "different": 63,
+        "total": 80
+      },
+      "sweep_blocks": {
+        "complete": 13,
+        "different": 0,
+        "total": 53
+      }
+    },
+    "policy_sha256": [
+      "a5abebd3746807e3a7a760d8c983bf617b0e859f8ceeee8fb86e7489d237b2ae",
+      "7f21f2e0491a0632a375c2eff23ca6a6ab1ccff492defb7a8e7a84a8a8523936"
+    ],
+    "rows": [
+      293415,
+      293408
+    ],
+    "total": 490
+  },
+  {
+    "command_sha256": [
+      "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87",
+      "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87"
+    ],
+    "compared_calls": 17349,
+    "complete": 80,
+    "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+    "different": 0,
+    "frames": 18189,
+    "per_task": {
+      "arrange_largest_number": {
+        "complete": 1,
+        "different": 0,
+        "total": 32
+      },
+      "fold_clothes": {
+        "complete": 0,
+        "different": 0,
+        "total": 23
+      },
+      "hang_mugs": {
+        "complete": 19,
+        "different": 0,
+        "total": 65
+      },
+      "make_toast": {
+        "complete": 15,
+        "different": 0,
+        "total": 53
+      },
+      "pack_objects_into_box": {
+        "complete": 10,
+        "different": 0,
+        "total": 54
+      },
+      "pour_liquid_into_cup": {
+        "complete": 3,
+        "different": 0,
+        "total": 29
+      },
+      "push_T": {
+        "complete": 1,
+        "different": 0,
+        "total": 17
+      },
+      "sort_nesting_dolls_by_size": {
+        "complete": 5,
+        "different": 0,
+        "total": 59
+      },
+      "stack_blocks": {
+        "complete": 0,
+        "different": 0,
+        "total": 11
+      },
+      "stack_bowls": {
+        "complete": 0,
+        "different": 0,
+        "total": 26
+      },
+      "store_laptop_and_headphones": {
+        "complete": 10,
+        "different": 0,
+        "total": 86
+      },
+      "sweep_blocks": {
+        "complete": 16,
+        "different": 0,
+        "total": 56
+      }
+    },
+    "policy_sha256": [
+      "a5abebd3746807e3a7a760d8c983bf617b0e859f8ceeee8fb86e7489d237b2ae",
+      "bbe62bb472f37c95cdb856ca4931df2eb85cf2d7ddbc0f215bbc089eb5983734"
+    ],
+    "rows": [
+      311936,
+      311936
+    ],
+    "total": 511
+  }
+]

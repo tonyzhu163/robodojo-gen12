@@ -1,0 +1,5150 @@
+{
+ "u02": {
+  "command_sha256": "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87",
+  "compact": 59276,
+  "compact_sha256": "5af25318aa687db29d40569da1d0c3f36722b06f35dd1957d13648e01456352c",
+  "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+  "cost": {
+   "arrange_largest_number": 2271,
+   "fold_clothes": 1276,
+   "hang_mugs": 8926,
+   "make_toast": 5026,
+   "module": 1955,
+   "pack_objects_into_box": 9590,
+   "pour_liquid_into_cup": 1553,
+   "push_T": 2213,
+   "shared": 8282,
+   "sort_nesting_dolls_by_size": 2583,
+   "stack_blocks": 972,
+   "stack_bowls": 608,
+   "store_laptop_and_headphones": 4367,
+   "sweep_blocks": 9105,
+   "unseen": 549
+  },
+  "decisions": {
+   "Motion.transfer": {
+    "compact": 251,
+    "shared_lines": 8,
+    "shared_token_bytes": 258,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "arrange": {
+    "compact": 873,
+    "shared_lines": 18,
+    "shared_token_bytes": 608,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size"
+    ]
+   },
+   "pick_path": {
+    "compact": 760,
+    "shared_lines": 31,
+    "shared_token_bytes": 873,
+    "tasks": [
+     "arrange_largest_number",
+     "pack_objects_into_box",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "stack": {
+    "compact": 1045,
+    "shared_lines": 25,
+    "shared_token_bytes": 570,
+    "tasks": [
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   }
+  },
+  "excluded": [
+   "Motion.__init__",
+   "Motion.both",
+   "Motion.follow",
+   "Motion.go",
+   "Motion.park",
+   "Motion.take",
+   "aligned",
+   "arm_span",
+   "axes",
+   "axial_grip",
+   "azimuth",
+   "blocks",
+   "boxes",
+   "circle_fit",
+   "components",
+   "cost",
+   "cross_grip",
+   "crust_mask",
+   "cubes",
+   "dish_centers",
+   "dishes",
+   "disk_gap",
+   "ease",
+   "episode",
+   "flat",
+   "footprint",
+   "gap_xy",
+   "grid_xy",
+   "heading",
+   "hsv",
+   "ik",
+   "jaw",
+   "joint_path",
+   "labels_for",
+   "load_axes",
+   "long_side",
+   "metric",
+   "metric32",
+   "morph",
+   "objects",
+   "observe",
+   "one_arm",
+   "opening_map",
+   "orient",
+   "outlines",
+   "pan_frame",
+   "perp",
+   "pieces",
+   "plane_xy",
+   "policy",
+   "ramp",
+   "regions",
+   "rims",
+   "roll_path",
+   "roofs",
+   "sites",
+   "strip_samples",
+   "tabletop",
+   "tool_pitch",
+   "uv",
+   "visible",
+   "wrist_spin",
+   "xy"
+  ],
+  "lines": {
+   "filtered_lines": 1736,
+   "filtered_shared_lines": 178,
+   "filtered_shared_token_bytes": 5184,
+   "filtered_single_lines": 1495,
+   "filtered_single_token_bytes": 42647,
+   "filtered_token_bytes": 49325,
+   "filtered_unseen_lines": 63,
+   "filtered_unseen_token_bytes": 1494,
+   "lines": 2586,
+   "shared_lines": 285,
+   "shared_token_bytes": 8478,
+   "single_lines": 2213,
+   "single_token_bytes": 66713,
+   "token_bytes": 77531,
+   "unseen_lines": 88,
+   "unseen_token_bytes": 2340
+  },
+  "per_task": {
+   "arrange_largest_number": {
+    "calls": 646,
+    "episodes": 32,
+    "rows": 15149
+   },
+   "fold_clothes": {
+    "calls": 320,
+    "episodes": 23,
+    "rows": 8326
+   },
+   "hang_mugs": {
+    "calls": 1739,
+    "episodes": 65,
+    "rows": 43193
+   },
+   "make_toast": {
+    "calls": 1907,
+    "episodes": 53,
+    "rows": 52868
+   },
+   "pack_objects_into_box": {
+    "calls": 1832,
+    "episodes": 54,
+    "rows": 48951
+   },
+   "pour_liquid_into_cup": {
+    "calls": 264,
+    "episodes": 29,
+    "rows": 7179
+   },
+   "push_T": {
+    "calls": 118,
+    "episodes": 17,
+    "rows": 2658
+   },
+   "sort_nesting_dolls_by_size": {
+    "calls": 1936,
+    "episodes": 59,
+    "rows": 30737
+   },
+   "stack_blocks": {
+    "calls": 89,
+    "episodes": 11,
+    "rows": 1983
+   },
+   "stack_bowls": {
+    "calls": 268,
+    "episodes": 26,
+    "rows": 6134
+   },
+   "store_laptop_and_headphones": {
+    "calls": 6631,
+    "episodes": 86,
+    "rows": 53163
+   },
+   "sweep_blocks": {
+    "calls": 1599,
+    "episodes": 56,
+    "rows": 41595
+   }
+  },
+  "raw_sha256": "28ca6f3da7ad1634871adc7e8e08d01ec6194333e3f66d25cc91e19d22ae4f8b",
+  "reach": {
+   "Motion.__init__": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.both": [
+    "sweep_blocks"
+   ],
+   "Motion.follow": [
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.go": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.park": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.take": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.transfer": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "aligned": [
+    "sweep_blocks"
+   ],
+   "arm_span": [
+    "pack_objects_into_box"
+   ],
+   "arrange": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size"
+   ],
+   "axes": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "axial_grip": [
+    "store_laptop_and_headphones"
+   ],
+   "azimuth": [
+    "pack_objects_into_box",
+    "sweep_blocks"
+   ],
+   "blocks": [
+    "stack_blocks"
+   ],
+   "boxes": [
+    "hang_mugs",
+    "sort_nesting_dolls_by_size",
+    "store_laptop_and_headphones"
+   ],
+   "broom_turn": [
+    "sweep_blocks"
+   ],
+   "brush_stroke": [
+    "sweep_blocks"
+   ],
+   "circle_fit": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_bowls"
+   ],
+   "close_lid": [
+    "store_laptop_and_headphones"
+   ],
+   "components": [
+    "arrange_largest_number",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "cost": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "cross_grip": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "crossing": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "crown_axis": [
+    "store_laptop_and_headphones"
+   ],
+   "crumb_source": [
+    "make_toast"
+   ],
+   "crust_mask": [
+    "make_toast"
+   ],
+   "cubes": [
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "desktop_transfer": [
+    "store_laptop_and_headphones"
+   ],
+   "dish_centers": [
+    "stack_bowls"
+   ],
+   "dishes": [
+    "stack_bowls"
+   ],
+   "disk_gap": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size"
+   ],
+   "dock_target": [
+    "store_laptop_and_headphones"
+   ],
+   "doll_group": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "doll_row": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "doll_shape": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "dolls": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "donor_edge": [
+    "make_toast"
+   ],
+   "dust_check": [
+    "sweep_blocks"
+   ],
+   "dust_pick": [
+    "sweep_blocks"
+   ],
+   "dust_shaft": [
+    "sweep_blocks"
+   ],
+   "ease": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "edge_pose": [
+    "store_laptop_and_headphones"
+   ],
+   "episode": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "file_laptop": [
+    "store_laptop_and_headphones"
+   ],
+   "finish_band": [
+    "sweep_blocks"
+   ],
+   "finish_blocks": [
+    "sweep_blocks"
+   ],
+   "finish_push": [
+    "sweep_blocks"
+   ],
+   "flat": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "fold": [
+    "fold_clothes"
+   ],
+   "footprint": [
+    "push_T"
+   ],
+   "gap_xy": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "gather_lip": [
+    "sweep_blocks"
+   ],
+   "glyphs": [
+    "arrange_largest_number"
+   ],
+   "golden": [
+    "make_toast"
+   ],
+   "grid_xy": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "hang": [
+    "hang_mugs"
+   ],
+   "heading": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "hinge_path": [
+    "push_T"
+   ],
+   "hinge_pose": [
+    "push_T"
+   ],
+   "hsv": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "ik": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "jaw": [
+    "arrange_largest_number",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "sweep_blocks"
+   ],
+   "joint_path": [
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pour_liquid_into_cup",
+    "store_laptop_and_headphones"
+   ],
+   "labels_for": [
+    "hang_mugs",
+    "make_toast"
+   ],
+   "lip_shaft": [
+    "sweep_blocks"
+   ],
+   "load_axes": [
+    "pack_objects_into_box"
+   ],
+   "long_side": [
+    "pack_objects_into_box",
+    "store_laptop_and_headphones"
+   ],
+   "metric": [
+    "fold_clothes",
+    "make_toast",
+    "pack_objects_into_box",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "metric32": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "morph": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "mug_bases": [
+    "hang_mugs"
+   ],
+   "mug_changed": [
+    "hang_mugs"
+   ],
+   "mug_clearance": [
+    "hang_mugs"
+   ],
+   "mug_contours": [
+    "hang_mugs"
+   ],
+   "mug_ends": [
+    "hang_mugs"
+   ],
+   "mug_handles": [
+    "hang_mugs"
+   ],
+   "mug_overfly": [
+    "hang_mugs"
+   ],
+   "mug_pair": [
+    "hang_mugs"
+   ],
+   "mug_pairs": [],
+   "mug_pegs": [
+    "hang_mugs"
+   ],
+   "mug_pinch": [
+    "hang_mugs"
+   ],
+   "mug_plan": [
+    "hang_mugs"
+   ],
+   "mug_pose": [
+    "hang_mugs"
+   ],
+   "mug_rack": [
+    "hang_mugs"
+   ],
+   "mug_sight": [
+    "hang_mugs"
+   ],
+   "mug_thread": [
+    "hang_mugs"
+   ],
+   "mug_tiers": [],
+   "mug_views": [
+    "hang_mugs"
+   ],
+   "nest_balance": [
+    "pack_objects_into_box"
+   ],
+   "nest_box": [
+    "pack_objects_into_box"
+   ],
+   "nest_clear": [
+    "pack_objects_into_box"
+   ],
+   "nest_entry": [
+    "pack_objects_into_box"
+   ],
+   "nest_handle": [
+    "pack_objects_into_box"
+   ],
+   "nest_head": [
+    "pack_objects_into_box"
+   ],
+   "nest_item": [
+    "pack_objects_into_box"
+   ],
+   "nest_miss": [
+    "pack_objects_into_box"
+   ],
+   "nest_path": [
+    "pack_objects_into_box"
+   ],
+   "nest_pinch": [
+    "pack_objects_into_box"
+   ],
+   "nest_receive": [
+    "pack_objects_into_box"
+   ],
+   "nest_relay": [
+    "pack_objects_into_box"
+   ],
+   "nest_room": [
+    "pack_objects_into_box"
+   ],
+   "nest_routes": [
+    "pack_objects_into_box"
+   ],
+   "nest_scene": [
+    "pack_objects_into_box"
+   ],
+   "nest_steady": [
+    "pack_objects_into_box"
+   ],
+   "nest_watch": [
+    "pack_objects_into_box"
+   ],
+   "nudge": [
+    "push_T"
+   ],
+   "objects": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "observe": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "one_arm": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "opening_map": [
+    "hang_mugs"
+   ],
+   "orient": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "outlines": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pack": [
+    "pack_objects_into_box"
+   ],
+   "pads": [
+    "arrange_largest_number"
+   ],
+   "pan_frame": [
+    "sweep_blocks"
+   ],
+   "perp": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pick_path": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "pieces": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pivot_fit": [
+    "push_T"
+   ],
+   "pivot_path": [
+    "push_T"
+   ],
+   "pivot_pose": [
+    "push_T"
+   ],
+   "plane_xy": [
+    "pack_objects_into_box",
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "policy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pour": [
+    "pour_liquid_into_cup"
+   ],
+   "put_down": [
+    "sweep_blocks"
+   ],
+   "ramp": [
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "regions": [
+    "push_T",
+    "sweep_blocks"
+   ],
+   "retain_gap": [
+    "sweep_blocks"
+   ],
+   "retain_park": [
+    "sweep_blocks"
+   ],
+   "rim_grasp": [
+    "hang_mugs"
+   ],
+   "rims": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_bowls"
+   ],
+   "roll_path": [
+    "sweep_blocks"
+   ],
+   "roofs": [
+    "stack_blocks"
+   ],
+   "scoop_brush": [
+    "sweep_blocks"
+   ],
+   "scoop_handoff": [
+    "sweep_blocks"
+   ],
+   "scoop_lane": [
+    "sweep_blocks"
+   ],
+   "scoop_path": [
+    "sweep_blocks"
+   ],
+   "scoop_pick": [
+    "sweep_blocks"
+   ],
+   "scoop_plan": [
+    "sweep_blocks"
+   ],
+   "sites": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "slice_outer": [
+    "make_toast"
+   ],
+   "slot_high": [
+    "make_toast"
+   ],
+   "slot_offset": [
+    "make_toast"
+   ],
+   "slot_seat": [
+    "make_toast"
+   ],
+   "stack": [
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "store_gear": [
+    "store_laptop_and_headphones"
+   ],
+   "strip_samples": [
+    "sweep_blocks"
+   ],
+   "stroke_candidates": [
+    "arrange_largest_number"
+   ],
+   "stroke_digit": [
+    "arrange_largest_number"
+   ],
+   "sweep": [
+    "sweep_blocks"
+   ],
+   "sweep_tools": [
+    "sweep_blocks"
+   ],
+   "tabletop": [
+    "stack_blocks"
+   ],
+   "toast": [
+    "make_toast"
+   ],
+   "toast_crust": [
+    "make_toast"
+   ],
+   "toast_pass": [
+    "make_toast"
+   ],
+   "toast_rack": [
+    "make_toast"
+   ],
+   "toast_rim": [
+    "make_toast"
+   ],
+   "toast_shift": [
+    "make_toast"
+   ],
+   "tool_pitch": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "tray_settle": [
+    "sweep_blocks"
+   ],
+   "untangle": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "uv": [
+    "hang_mugs",
+    "make_toast",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "vessels": [
+    "pour_liquid_into_cup"
+   ],
+   "visible": [
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "sweep_blocks"
+   ],
+   "worktop": [
+    "store_laptop_and_headphones"
+   ],
+   "wrist_spin": [
+    "hang_mugs"
+   ],
+   "xy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ]
+  },
+  "readable": 142298,
+  "residual": {
+   "filtered_lines": 1515,
+   "filtered_shared_lines": 28,
+   "filtered_shared_token_bytes": 590,
+   "filtered_single_lines": 1429,
+   "filtered_single_token_bytes": 40658,
+   "filtered_token_bytes": 42688,
+   "filtered_unseen_lines": 58,
+   "filtered_unseen_token_bytes": 1440,
+   "lines": 2283,
+   "shared_lines": 82,
+   "shared_token_bytes": 2309,
+   "single_lines": 2118,
+   "single_token_bytes": 63582,
+   "token_bytes": 68177,
+   "unseen_lines": 83,
+   "unseen_token_bytes": 2286
+  }
+ },
+ "u03": {
+  "command_sha256": "ee70ebeecad4daade7e7e580c2d82764fb10aafdc11cef28508321d102ced547",
+  "compact": 56036,
+  "compact_sha256": "27bfed228415b02f7d1fdd1cb5e809e9d560569a4a8de4f387acbac5ffb29e79",
+  "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+  "cost": {
+   "arrange_largest_number": 2273,
+   "fold_clothes": 1284,
+   "hang_mugs": 8110,
+   "make_toast": 5046,
+   "module": 1880,
+   "pack_objects_into_box": 9549,
+   "pour_liquid_into_cup": 1553,
+   "push_T": 2216,
+   "shared": 8799,
+   "sort_nesting_dolls_by_size": 1769,
+   "stack_blocks": 889,
+   "stack_bowls": 460,
+   "store_laptop_and_headphones": 4384,
+   "sweep_blocks": 7824
+  },
+  "decisions": {
+   "Motion.transfer": {
+    "compact": 253,
+    "shared_lines": 8,
+    "shared_token_bytes": 258,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "arrange": {
+    "compact": 879,
+    "shared_lines": 18,
+    "shared_token_bytes": 611,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size"
+    ]
+   },
+   "group": {
+    "compact": 482,
+    "shared_lines": 18,
+    "shared_token_bytes": 542,
+    "tasks": [
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "pick_path": {
+    "compact": 764,
+    "shared_lines": 31,
+    "shared_token_bytes": 873,
+    "tasks": [
+     "arrange_largest_number",
+     "pack_objects_into_box",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "stack": {
+    "compact": 917,
+    "shared_lines": 32,
+    "shared_token_bytes": 835,
+    "tasks": [
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "supports": {
+    "compact": 150,
+    "shared_lines": 6,
+    "shared_token_bytes": 199,
+    "tasks": [
+     "pack_objects_into_box",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   }
+  },
+  "excluded": [
+   "Motion.__init__",
+   "Motion.both",
+   "Motion.follow",
+   "Motion.go",
+   "Motion.park",
+   "Motion.take",
+   "aligned",
+   "arm_span",
+   "axes",
+   "axial_grip",
+   "azimuth",
+   "blocks",
+   "boxes",
+   "circle_fit",
+   "components",
+   "cost",
+   "cross_grip",
+   "crust_mask",
+   "cubes",
+   "dishes",
+   "disk_gap",
+   "ease",
+   "episode",
+   "flat",
+   "footprint",
+   "gap_xy",
+   "grid_xy",
+   "heading",
+   "hsv",
+   "ik",
+   "jaw",
+   "joint_path",
+   "labels_for",
+   "load_axes",
+   "long_side",
+   "metric",
+   "metric32",
+   "morph",
+   "objects",
+   "observe",
+   "one_arm",
+   "opening_map",
+   "orient",
+   "outlines",
+   "perp",
+   "pieces",
+   "plane_xy",
+   "policy",
+   "ramp",
+   "reach_at",
+   "regions",
+   "rims",
+   "roll_path",
+   "roofs",
+   "rotate_axes",
+   "sites",
+   "strip_samples",
+   "tabletop",
+   "tool_pitch",
+   "uv",
+   "visible",
+   "wrist_spin",
+   "xy"
+  ],
+  "lines": {
+   "filtered_lines": 1616,
+   "filtered_shared_lines": 192,
+   "filtered_shared_token_bytes": 5528,
+   "filtered_single_lines": 1382,
+   "filtered_single_token_bytes": 38690,
+   "filtered_token_bytes": 44996,
+   "filtered_unseen_lines": 42,
+   "filtered_unseen_token_bytes": 778,
+   "lines": 2431,
+   "shared_lines": 316,
+   "shared_token_bytes": 9487,
+   "single_lines": 2058,
+   "single_token_bytes": 61637,
+   "token_bytes": 72365,
+   "unseen_lines": 57,
+   "unseen_token_bytes": 1241
+  },
+  "per_task": {
+   "arrange_largest_number": {
+    "calls": 646,
+    "episodes": 32,
+    "rows": 15149
+   },
+   "fold_clothes": {
+    "calls": 320,
+    "episodes": 23,
+    "rows": 8326
+   },
+   "hang_mugs": {
+    "calls": 1740,
+    "episodes": 65,
+    "rows": 43192
+   },
+   "make_toast": {
+    "calls": 1907,
+    "episodes": 53,
+    "rows": 52868
+   },
+   "pack_objects_into_box": {
+    "calls": 1834,
+    "episodes": 54,
+    "rows": 49268
+   },
+   "pour_liquid_into_cup": {
+    "calls": 264,
+    "episodes": 29,
+    "rows": 7179
+   },
+   "push_T": {
+    "calls": 118,
+    "episodes": 17,
+    "rows": 2658
+   },
+   "sort_nesting_dolls_by_size": {
+    "calls": 1871,
+    "episodes": 59,
+    "rows": 30252
+   },
+   "stack_blocks": {
+    "calls": 89,
+    "episodes": 11,
+    "rows": 1967
+   },
+   "stack_bowls": {
+    "calls": 268,
+    "episodes": 26,
+    "rows": 6133
+   },
+   "store_laptop_and_headphones": {
+    "calls": 6632,
+    "episodes": 86,
+    "rows": 53151
+   },
+   "sweep_blocks": {
+    "calls": 1580,
+    "episodes": 56,
+    "rows": 41063
+   }
+  },
+  "raw_sha256": "fa4625ad71e666601f7e0d960fc308756a0bc6d5320a934b45d66a5612a0a507",
+  "reach": {
+   "Motion.__init__": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.both": [
+    "sweep_blocks"
+   ],
+   "Motion.follow": [
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.go": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.park": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.take": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.transfer": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "aligned": [
+    "sweep_blocks"
+   ],
+   "arm_span": [
+    "pack_objects_into_box"
+   ],
+   "arrange": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size"
+   ],
+   "axes": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "axial_grip": [
+    "store_laptop_and_headphones"
+   ],
+   "azimuth": [
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sweep_blocks"
+   ],
+   "blocks": [
+    "stack_blocks"
+   ],
+   "boxes": [
+    "hang_mugs",
+    "sort_nesting_dolls_by_size",
+    "store_laptop_and_headphones"
+   ],
+   "broom_turn": [
+    "sweep_blocks"
+   ],
+   "circle_fit": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_bowls"
+   ],
+   "close_lid": [
+    "store_laptop_and_headphones"
+   ],
+   "components": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "cost": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "cross_grip": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "crossing": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "crown_axis": [
+    "store_laptop_and_headphones"
+   ],
+   "crumb_source": [
+    "make_toast"
+   ],
+   "crust_mask": [
+    "make_toast"
+   ],
+   "cubes": [
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "cuts": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "desktop_transfer": [
+    "store_laptop_and_headphones"
+   ],
+   "dishes": [
+    "stack_bowls"
+   ],
+   "disk_gap": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "dock_target": [
+    "store_laptop_and_headphones"
+   ],
+   "doll_group": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "doll_row": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "doll_shape": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "dolls": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "donor_edge": [
+    "make_toast"
+   ],
+   "dust_check": [
+    "sweep_blocks"
+   ],
+   "dust_shaft": [
+    "sweep_blocks"
+   ],
+   "ease": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "edge_pose": [
+    "store_laptop_and_headphones"
+   ],
+   "episode": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "file_laptop": [
+    "store_laptop_and_headphones"
+   ],
+   "finish_band": [
+    "sweep_blocks"
+   ],
+   "finish_blocks": [
+    "sweep_blocks"
+   ],
+   "flat": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "fold": [
+    "fold_clothes"
+   ],
+   "footprint": [
+    "push_T"
+   ],
+   "gap_xy": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "gather_lip": [
+    "sweep_blocks"
+   ],
+   "glyphs": [
+    "arrange_largest_number"
+   ],
+   "golden": [
+    "make_toast"
+   ],
+   "grid_xy": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "group": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "hand_camera": [
+    "hang_mugs"
+   ],
+   "hang": [
+    "hang_mugs"
+   ],
+   "heading": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "hinge_path": [
+    "push_T"
+   ],
+   "hinge_pose": [
+    "push_T"
+   ],
+   "hsv": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "ik": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "jaw": [
+    "arrange_largest_number",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "sweep_blocks"
+   ],
+   "joint_path": [
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pour_liquid_into_cup",
+    "store_laptop_and_headphones"
+   ],
+   "labels_for": [
+    "hang_mugs",
+    "make_toast"
+   ],
+   "lip_shaft": [
+    "sweep_blocks"
+   ],
+   "load_axes": [
+    "pack_objects_into_box"
+   ],
+   "long_side": [
+    "pack_objects_into_box",
+    "store_laptop_and_headphones"
+   ],
+   "metric": [
+    "fold_clothes",
+    "make_toast",
+    "pack_objects_into_box",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "metric32": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "morph": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "mug_clearance": [
+    "hang_mugs"
+   ],
+   "mug_contours": [
+    "hang_mugs"
+   ],
+   "mug_ends": [
+    "hang_mugs"
+   ],
+   "mug_handles": [
+    "hang_mugs"
+   ],
+   "mug_overfly": [
+    "hang_mugs"
+   ],
+   "mug_pair": [
+    "hang_mugs"
+   ],
+   "mug_plan": [
+    "hang_mugs"
+   ],
+   "mug_pose": [
+    "hang_mugs"
+   ],
+   "mug_rack": [
+    "hang_mugs"
+   ],
+   "mug_sight": [
+    "hang_mugs"
+   ],
+   "mug_thread": [
+    "hang_mugs"
+   ],
+   "mug_views": [
+    "hang_mugs"
+   ],
+   "nest_balance": [
+    "pack_objects_into_box"
+   ],
+   "nest_box": [
+    "pack_objects_into_box"
+   ],
+   "nest_clear": [
+    "pack_objects_into_box"
+   ],
+   "nest_entry": [
+    "pack_objects_into_box"
+   ],
+   "nest_handle": [
+    "pack_objects_into_box"
+   ],
+   "nest_head": [
+    "pack_objects_into_box"
+   ],
+   "nest_item": [
+    "pack_objects_into_box"
+   ],
+   "nest_miss": [
+    "pack_objects_into_box"
+   ],
+   "nest_path": [
+    "pack_objects_into_box"
+   ],
+   "nest_pinch": [
+    "pack_objects_into_box"
+   ],
+   "nest_receive": [
+    "pack_objects_into_box"
+   ],
+   "nest_relay": [
+    "pack_objects_into_box"
+   ],
+   "nest_room": [
+    "pack_objects_into_box"
+   ],
+   "nest_routes": [
+    "pack_objects_into_box"
+   ],
+   "nest_scene": [
+    "pack_objects_into_box"
+   ],
+   "nest_steady": [
+    "pack_objects_into_box"
+   ],
+   "nest_watch": [
+    "pack_objects_into_box"
+   ],
+   "nudge": [
+    "push_T"
+   ],
+   "objects": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "observe": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "one_arm": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "opening_map": [
+    "hang_mugs"
+   ],
+   "orient": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "outlines": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pack": [
+    "pack_objects_into_box"
+   ],
+   "pads": [
+    "arrange_largest_number"
+   ],
+   "perp": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pick_path": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "pieces": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pivot_fit": [
+    "push_T"
+   ],
+   "pivot_path": [
+    "push_T"
+   ],
+   "pivot_pose": [
+    "push_T"
+   ],
+   "plane_xy": [
+    "pack_objects_into_box",
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "policy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pour": [
+    "pour_liquid_into_cup"
+   ],
+   "put_down": [
+    "sweep_blocks"
+   ],
+   "ramp": [
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "reach_at": [
+    "sweep_blocks"
+   ],
+   "regions": [
+    "push_T",
+    "sweep_blocks"
+   ],
+   "rims": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_bowls"
+   ],
+   "roll_path": [
+    "sweep_blocks"
+   ],
+   "roofs": [
+    "stack_blocks"
+   ],
+   "rotate_axes": [
+    "hang_mugs"
+   ],
+   "scoop_brush": [
+    "sweep_blocks"
+   ],
+   "scoop_handoff": [
+    "sweep_blocks"
+   ],
+   "scoop_lane": [
+    "sweep_blocks"
+   ],
+   "scoop_path": [
+    "sweep_blocks"
+   ],
+   "scoop_pick": [
+    "sweep_blocks"
+   ],
+   "scoop_plan": [
+    "sweep_blocks"
+   ],
+   "sites": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "slice_outer": [
+    "make_toast"
+   ],
+   "slot_high": [
+    "make_toast"
+   ],
+   "slot_offset": [
+    "make_toast"
+   ],
+   "slot_seat": [
+    "make_toast"
+   ],
+   "stack": [
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "store_gear": [
+    "store_laptop_and_headphones"
+   ],
+   "strip_samples": [
+    "sweep_blocks"
+   ],
+   "stroke_candidates": [
+    "arrange_largest_number"
+   ],
+   "stroke_digit": [
+    "arrange_largest_number"
+   ],
+   "supports": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "sweep": [
+    "sweep_blocks"
+   ],
+   "sweep_tools": [
+    "sweep_blocks"
+   ],
+   "tabletop": [
+    "stack_blocks"
+   ],
+   "toast": [
+    "make_toast"
+   ],
+   "toast_crust": [
+    "make_toast"
+   ],
+   "toast_pass": [
+    "make_toast"
+   ],
+   "toast_rack": [
+    "make_toast"
+   ],
+   "toast_rim": [
+    "make_toast"
+   ],
+   "toast_shift": [
+    "make_toast"
+   ],
+   "tool_pitch": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "uv": [
+    "hang_mugs",
+    "make_toast",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "vessels": [
+    "pour_liquid_into_cup"
+   ],
+   "visible": [
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "sweep_blocks"
+   ],
+   "worktop": [
+    "store_laptop_and_headphones"
+   ],
+   "wrist_spin": [
+    "hang_mugs"
+   ],
+   "xy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ]
+  },
+  "readable": 131434,
+  "residual": {
+   "filtered_lines": 1404,
+   "filtered_shared_lines": 42,
+   "filtered_shared_token_bytes": 934,
+   "filtered_single_lines": 1325,
+   "filtered_single_token_bytes": 36930,
+   "filtered_token_bytes": 38597,
+   "filtered_unseen_lines": 37,
+   "filtered_unseen_token_bytes": 733,
+   "lines": 2142,
+   "shared_lines": 113,
+   "shared_token_bytes": 3318,
+   "single_lines": 1977,
+   "single_token_bytes": 58918,
+   "token_bytes": 63432,
+   "unseen_lines": 52,
+   "unseen_token_bytes": 1196
+  }
+ },
+ "v02": {
+  "command_sha256": "ee70ebeecad4daade7e7e580c2d82764fb10aafdc11cef28508321d102ced547",
+  "compact": 52969,
+  "compact_sha256": "70d4f9b736ffccdf36e1a9ebf53b8c251340d73f0ee4bd72418b47369b87362c",
+  "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+  "cost": {
+   "arrange_largest_number": 2094,
+   "fold_clothes": 1093,
+   "hang_mugs": 7888,
+   "make_toast": 4445,
+   "module": 1792,
+   "pack_objects_into_box": 8787,
+   "pour_liquid_into_cup": 1400,
+   "push_T": 1814,
+   "shared": 9656,
+   "sort_nesting_dolls_by_size": 1685,
+   "stack_blocks": 621,
+   "stack_bowls": 448,
+   "store_laptop_and_headphones": 3852,
+   "sweep_blocks": 7394
+  },
+  "decisions": {
+   "Motion.transfer": {
+    "compact": 192,
+    "shared_lines": 6,
+    "shared_token_bytes": 192,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "arrange": {
+    "compact": 870,
+    "shared_lines": 20,
+    "shared_token_bytes": 642,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size"
+    ]
+   },
+   "group": {
+    "compact": 487,
+    "shared_lines": 19,
+    "shared_token_bytes": 567,
+    "tasks": [
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "pick_path": {
+    "compact": 682,
+    "shared_lines": 31,
+    "shared_token_bytes": 804,
+    "tasks": [
+     "arrange_largest_number",
+     "pack_objects_into_box",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "stack": {
+    "compact": 886,
+    "shared_lines": 32,
+    "shared_token_bytes": 894,
+    "tasks": [
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "supports": {
+    "compact": 150,
+    "shared_lines": 6,
+    "shared_token_bytes": 200,
+    "tasks": [
+     "pack_objects_into_box",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   }
+  },
+  "excluded": [
+   "Motion.__call__",
+   "Motion.__init__",
+   "Motion.follow",
+   "Motion.park",
+   "Motion.take",
+   "aligned",
+   "arm_span",
+   "axes",
+   "azimuth",
+   "basis",
+   "blocks",
+   "boxes",
+   "camera_in_hand",
+   "components",
+   "contact_frame",
+   "cost",
+   "cross_grip",
+   "crust_mask",
+   "cubes",
+   "cycle",
+   "dishes",
+   "disk_gap",
+   "ease",
+   "episode",
+   "gap_xy",
+   "grasp_cycle",
+   "grid_xy",
+   "hands",
+   "heading",
+   "held",
+   "hsv",
+   "ik",
+   "jaw",
+   "joint_path",
+   "labels_for",
+   "load_axes",
+   "long_side",
+   "metric",
+   "metric32",
+   "morph",
+   "notches",
+   "objects",
+   "one_arm",
+   "opening_map",
+   "orient",
+   "outlines",
+   "overhead",
+   "pan_frame",
+   "panels",
+   "peg_distance",
+   "perp",
+   "pieces",
+   "plane_xy",
+   "policy",
+   "projected",
+   "ramp",
+   "ranked",
+   "reach_at",
+   "regions",
+   "rims",
+   "rotate_axes",
+   "sites",
+   "span_center",
+   "spin",
+   "strip_samples",
+   "tool_pitch",
+   "travel_time",
+   "turn_to",
+   "unit",
+   "uv",
+   "visible",
+   "wrist",
+   "wrist_spin",
+   "wrists",
+   "xy"
+  ],
+  "lines": {
+   "filtered_lines": 1448,
+   "filtered_shared_lines": 204,
+   "filtered_shared_token_bytes": 5745,
+   "filtered_single_lines": 1208,
+   "filtered_single_token_bytes": 34074,
+   "filtered_token_bytes": 40391,
+   "filtered_unseen_lines": 36,
+   "filtered_unseen_token_bytes": 572,
+   "lines": 2230,
+   "shared_lines": 344,
+   "shared_token_bytes": 10451,
+   "single_lines": 1839,
+   "single_token_bytes": 56762,
+   "token_bytes": 68166,
+   "unseen_lines": 47,
+   "unseen_token_bytes": 953
+  },
+  "per_task": {
+   "arrange_largest_number": {
+    "calls": 646,
+    "episodes": 32,
+    "rows": 15149
+   },
+   "fold_clothes": {
+    "calls": 320,
+    "episodes": 23,
+    "rows": 8326
+   },
+   "hang_mugs": {
+    "calls": 1740,
+    "episodes": 65,
+    "rows": 43192
+   },
+   "make_toast": {
+    "calls": 1907,
+    "episodes": 53,
+    "rows": 52868
+   },
+   "pack_objects_into_box": {
+    "calls": 1834,
+    "episodes": 54,
+    "rows": 49268
+   },
+   "pour_liquid_into_cup": {
+    "calls": 264,
+    "episodes": 29,
+    "rows": 7179
+   },
+   "push_T": {
+    "calls": 118,
+    "episodes": 17,
+    "rows": 2658
+   },
+   "sort_nesting_dolls_by_size": {
+    "calls": 1871,
+    "episodes": 59,
+    "rows": 30252
+   },
+   "stack_blocks": {
+    "calls": 89,
+    "episodes": 11,
+    "rows": 1967
+   },
+   "stack_bowls": {
+    "calls": 268,
+    "episodes": 26,
+    "rows": 6133
+   },
+   "store_laptop_and_headphones": {
+    "calls": 6632,
+    "episodes": 86,
+    "rows": 53151
+   },
+   "sweep_blocks": {
+    "calls": 1580,
+    "episodes": 56,
+    "rows": 41063
+   }
+  },
+  "raw_sha256": "b85438ca28a1af148aa5e8e388447c95b788bcb97ff9dc65ae4f25bbb4a005db",
+  "reach": {
+   "Motion.__call__": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.__init__": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.follow": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.park": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.take": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.transfer": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "aligned": [
+    "push_T",
+    "sweep_blocks"
+   ],
+   "arm_span": [
+    "pack_objects_into_box"
+   ],
+   "arrange": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size"
+   ],
+   "axes": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "azimuth": [
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sweep_blocks"
+   ],
+   "basis": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "blocks": [
+    "stack_blocks"
+   ],
+   "boxes": [
+    "hang_mugs",
+    "sort_nesting_dolls_by_size",
+    "store_laptop_and_headphones"
+   ],
+   "bread_pickup": [
+    "make_toast"
+   ],
+   "broom_turn": [
+    "sweep_blocks"
+   ],
+   "camera_in_hand": [
+    "hang_mugs"
+   ],
+   "close_lid": [
+    "store_laptop_and_headphones"
+   ],
+   "components": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "contact_frame": [
+    "pack_objects_into_box"
+   ],
+   "cost": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "cross_grip": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "crossing": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "crown_axis": [
+    "store_laptop_and_headphones"
+   ],
+   "crust_mask": [
+    "make_toast"
+   ],
+   "cubes": [
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "cuts": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "cycle": [
+    "make_toast",
+    "pour_liquid_into_cup"
+   ],
+   "desktop_transfer": [
+    "store_laptop_and_headphones"
+   ],
+   "dishes": [
+    "stack_bowls"
+   ],
+   "disk_gap": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "dock_target": [
+    "store_laptop_and_headphones"
+   ],
+   "doll_row": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "doll_shape": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "dolls": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "dust_check": [
+    "sweep_blocks"
+   ],
+   "dust_shaft": [
+    "sweep_blocks"
+   ],
+   "ease": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "edge_pose": [
+    "store_laptop_and_headphones"
+   ],
+   "episode": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "file_laptop": [
+    "store_laptop_and_headphones"
+   ],
+   "finish_band": [
+    "sweep_blocks"
+   ],
+   "finish_blocks": [
+    "sweep_blocks"
+   ],
+   "fold": [
+    "fold_clothes"
+   ],
+   "gap_xy": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "gather_lip": [
+    "sweep_blocks"
+   ],
+   "glyphs": [
+    "arrange_largest_number"
+   ],
+   "grasp_cycle": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "grid_xy": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "group": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "hand": [
+    "store_laptop_and_headphones"
+   ],
+   "hands": [
+    "arrange_largest_number",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "hang": [
+    "hang_mugs"
+   ],
+   "heading": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "held": [
+    "sweep_blocks"
+   ],
+   "hinge_path": [
+    "push_T"
+   ],
+   "hsv": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "ik": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "jaw": [
+    "arrange_largest_number",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "sweep_blocks"
+   ],
+   "joint_path": [
+    "hang_mugs",
+    "make_toast",
+    "push_T"
+   ],
+   "labels_for": [
+    "hang_mugs",
+    "make_toast"
+   ],
+   "lip_shaft": [
+    "sweep_blocks"
+   ],
+   "load_axes": [
+    "pack_objects_into_box"
+   ],
+   "long_side": [
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "metric": [
+    "fold_clothes",
+    "make_toast",
+    "pack_objects_into_box",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "metric32": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "morph": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "mug_clearance": [
+    "hang_mugs"
+   ],
+   "mug_contours": [
+    "hang_mugs"
+   ],
+   "mug_ends": [
+    "hang_mugs"
+   ],
+   "mug_handles": [
+    "hang_mugs"
+   ],
+   "mug_overfly": [
+    "hang_mugs"
+   ],
+   "mug_pair": [
+    "hang_mugs"
+   ],
+   "mug_plan": [
+    "hang_mugs"
+   ],
+   "mug_pose": [
+    "hang_mugs"
+   ],
+   "mug_rack": [
+    "hang_mugs"
+   ],
+   "mug_sight": [
+    "hang_mugs"
+   ],
+   "mug_thread": [
+    "hang_mugs"
+   ],
+   "mug_views": [
+    "hang_mugs"
+   ],
+   "nest_box": [
+    "pack_objects_into_box"
+   ],
+   "nest_clear": [
+    "pack_objects_into_box"
+   ],
+   "nest_handle": [
+    "pack_objects_into_box"
+   ],
+   "nest_head": [
+    "pack_objects_into_box"
+   ],
+   "nest_item": [
+    "pack_objects_into_box"
+   ],
+   "nest_path": [
+    "pack_objects_into_box"
+   ],
+   "nest_pinch": [
+    "pack_objects_into_box"
+   ],
+   "nest_receive": [
+    "pack_objects_into_box"
+   ],
+   "nest_relay": [
+    "pack_objects_into_box"
+   ],
+   "nest_room": [
+    "pack_objects_into_box"
+   ],
+   "nest_routes": [
+    "pack_objects_into_box"
+   ],
+   "nest_scene": [
+    "pack_objects_into_box"
+   ],
+   "nest_watch": [
+    "pack_objects_into_box"
+   ],
+   "notches": [
+    "arrange_largest_number",
+    "fold_clothes"
+   ],
+   "nudge": [
+    "push_T"
+   ],
+   "objects": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "one_arm": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "opening_map": [
+    "hang_mugs"
+   ],
+   "orient": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "outlines": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "overhead": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "pack": [
+    "pack_objects_into_box"
+   ],
+   "pack_path": [
+    "pack_objects_into_box"
+   ],
+   "pads": [
+    "arrange_largest_number"
+   ],
+   "pan_frame": [
+    "sweep_blocks"
+   ],
+   "panels": [
+    "make_toast",
+    "store_laptop_and_headphones"
+   ],
+   "peg_distance": [
+    "hang_mugs"
+   ],
+   "perp": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pick_path": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "pieces": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pivot_path": [
+    "push_T"
+   ],
+   "pivot_pose": [
+    "push_T"
+   ],
+   "plane_xy": [
+    "pack_objects_into_box",
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "policy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pour": [
+    "pour_liquid_into_cup"
+   ],
+   "projected": [
+    "arrange_largest_number",
+    "make_toast",
+    "store_laptop_and_headphones"
+   ],
+   "put_down": [
+    "sweep_blocks"
+   ],
+   "ramp": [
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "ranked": [
+    "hang_mugs",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones"
+   ],
+   "reach_at": [
+    "sweep_blocks"
+   ],
+   "regions": [
+    "push_T",
+    "sweep_blocks"
+   ],
+   "rims": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_bowls"
+   ],
+   "rotate_axes": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "scoop_brush": [
+    "sweep_blocks"
+   ],
+   "scoop_handoff": [
+    "sweep_blocks"
+   ],
+   "scoop_lane": [
+    "sweep_blocks"
+   ],
+   "scoop_path": [
+    "sweep_blocks"
+   ],
+   "scoop_pick": [
+    "sweep_blocks"
+   ],
+   "scoop_plan": [
+    "sweep_blocks"
+   ],
+   "sites": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "slot_offset": [
+    "make_toast"
+   ],
+   "slot_recovery": [
+    "make_toast"
+   ],
+   "span_center": [
+    "arrange_largest_number",
+    "make_toast",
+    "pack_objects_into_box",
+    "stack_bowls",
+    "sweep_blocks"
+   ],
+   "spin": [
+    "pour_liquid_into_cup",
+    "push_T"
+   ],
+   "stack": [
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "store_gear": [
+    "store_laptop_and_headphones"
+   ],
+   "strip_samples": [
+    "sweep_blocks"
+   ],
+   "stroke_candidates": [
+    "arrange_largest_number"
+   ],
+   "supports": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "sweep": [
+    "sweep_blocks"
+   ],
+   "sweep_tools": [
+    "sweep_blocks"
+   ],
+   "toast": [
+    "make_toast"
+   ],
+   "toast_flight": [
+    "make_toast"
+   ],
+   "toast_rack": [
+    "make_toast"
+   ],
+   "toast_rim": [
+    "make_toast"
+   ],
+   "toast_shift": [
+    "make_toast"
+   ],
+   "together": [
+    "sweep_blocks"
+   ],
+   "tool_pitch": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "travel_time": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size"
+   ],
+   "turn_to": [
+    "push_T"
+   ],
+   "unit": [
+    "hang_mugs",
+    "store_laptop_and_headphones"
+   ],
+   "uv": [
+    "hang_mugs",
+    "make_toast",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "vessels": [
+    "pour_liquid_into_cup"
+   ],
+   "visible": [
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "sweep_blocks"
+   ],
+   "worktop": [
+    "store_laptop_and_headphones"
+   ],
+   "wrist": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "wrist_spin": [
+    "hang_mugs"
+   ],
+   "wrists": [
+    "hang_mugs",
+    "pack_objects_into_box",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "xy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ]
+  },
+  "readable": 122555,
+  "residual": {
+   "filtered_lines": 1218,
+   "filtered_shared_lines": 44,
+   "filtered_shared_token_bytes": 962,
+   "filtered_single_lines": 1145,
+   "filtered_single_token_bytes": 32294,
+   "filtered_token_bytes": 33766,
+   "filtered_unseen_lines": 29,
+   "filtered_unseen_token_bytes": 510,
+   "lines": 1911,
+   "shared_lines": 114,
+   "shared_token_bytes": 3299,
+   "single_lines": 1757,
+   "single_token_bytes": 54294,
+   "token_bytes": 58484,
+   "unseen_lines": 40,
+   "unseen_token_bytes": 891
+  }
+ },
+ "w01": {
+  "command_sha256": "31604de62b1ccd4d082b4676002134e721ac56cbe2e41424d7c76aa2b4998874",
+  "compact": 52655,
+  "compact_sha256": "abc13e0b571a23215b50bffc7366b262d6bccd221074acaf5e684efb523dc8d4",
+  "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+  "cost": {
+   "arrange_largest_number": 2094,
+   "fold_clothes": 1093,
+   "hang_mugs": 7467,
+   "make_toast": 4445,
+   "module": 1770,
+   "pack_objects_into_box": 8791,
+   "pour_liquid_into_cup": 1400,
+   "push_T": 1814,
+   "shared": 9749,
+   "sort_nesting_dolls_by_size": 1685,
+   "stack_blocks": 651,
+   "stack_bowls": 448,
+   "store_laptop_and_headphones": 3852,
+   "sweep_blocks": 7396
+  },
+  "decisions": {
+   "Motion.transfer": {
+    "compact": 192,
+    "shared_lines": 6,
+    "shared_token_bytes": 192,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "arrange": {
+    "compact": 870,
+    "shared_lines": 20,
+    "shared_token_bytes": 642,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size"
+    ]
+   },
+   "group": {
+    "compact": 487,
+    "shared_lines": 19,
+    "shared_token_bytes": 567,
+    "tasks": [
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "pick_path": {
+    "compact": 682,
+    "shared_lines": 31,
+    "shared_token_bytes": 804,
+    "tasks": [
+     "arrange_largest_number",
+     "pack_objects_into_box",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "stack": {
+    "compact": 886,
+    "shared_lines": 32,
+    "shared_token_bytes": 894,
+    "tasks": [
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "supports": {
+    "compact": 150,
+    "shared_lines": 6,
+    "shared_token_bytes": 200,
+    "tasks": [
+     "pack_objects_into_box",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   }
+  },
+  "excluded": [
+   "Motion.__call__",
+   "Motion.__init__",
+   "Motion.follow",
+   "Motion.park",
+   "Motion.take",
+   "aligned",
+   "arm_span",
+   "axes",
+   "azimuth",
+   "basis",
+   "blocks",
+   "boxes",
+   "camera_in_hand",
+   "components",
+   "contact_frame",
+   "cost",
+   "cross_grip",
+   "crust_mask",
+   "cubes",
+   "cycle",
+   "dishes",
+   "disk_gap",
+   "ease",
+   "episode",
+   "gap_xy",
+   "grasp_cycle",
+   "grid_xy",
+   "hands",
+   "heading",
+   "held",
+   "hsv",
+   "ik",
+   "jaw",
+   "joint_path",
+   "labels_for",
+   "load_axes",
+   "long_side",
+   "metric",
+   "metric32",
+   "morph",
+   "notches",
+   "objects",
+   "one_arm",
+   "opening_map",
+   "orient",
+   "outlines",
+   "overhead",
+   "pan_frame",
+   "panels",
+   "peg_distance",
+   "perp",
+   "pieces",
+   "plane_xy",
+   "policy",
+   "projected",
+   "ramp",
+   "ranked",
+   "reach_at",
+   "regions",
+   "rims",
+   "rotate_axes",
+   "sites",
+   "span_center",
+   "spin",
+   "strip_samples",
+   "tool_pitch",
+   "travel_time",
+   "turn_to",
+   "unit",
+   "uv",
+   "visible",
+   "wrist",
+   "wrist_spin",
+   "wrists",
+   "xy"
+  ],
+  "lines": {
+   "filtered_lines": 1437,
+   "filtered_shared_lines": 207,
+   "filtered_shared_token_bytes": 5818,
+   "filtered_single_lines": 1194,
+   "filtered_single_token_bytes": 33681,
+   "filtered_token_bytes": 40071,
+   "filtered_unseen_lines": 36,
+   "filtered_unseen_token_bytes": 572,
+   "lines": 2217,
+   "shared_lines": 348,
+   "shared_token_bytes": 10546,
+   "single_lines": 1822,
+   "single_token_bytes": 56224,
+   "token_bytes": 67723,
+   "unseen_lines": 47,
+   "unseen_token_bytes": 953
+  },
+  "per_task": {
+   "arrange_largest_number": {
+    "calls": 646,
+    "episodes": 32,
+    "rows": 15149
+   },
+   "fold_clothes": {
+    "calls": 320,
+    "episodes": 23,
+    "rows": 8326
+   },
+   "hang_mugs": {
+    "calls": 1740,
+    "episodes": 65,
+    "rows": 43192
+   },
+   "make_toast": {
+    "calls": 1907,
+    "episodes": 53,
+    "rows": 52868
+   },
+   "pack_objects_into_box": {
+    "calls": 1834,
+    "episodes": 54,
+    "rows": 49268
+   },
+   "pour_liquid_into_cup": {
+    "calls": 264,
+    "episodes": 29,
+    "rows": 7179
+   },
+   "push_T": {
+    "calls": 118,
+    "episodes": 17,
+    "rows": 2658
+   },
+   "sort_nesting_dolls_by_size": {
+    "calls": 1871,
+    "episodes": 59,
+    "rows": 30252
+   },
+   "stack_blocks": {
+    "calls": 89,
+    "episodes": 11,
+    "rows": 1967
+   },
+   "stack_bowls": {
+    "calls": 268,
+    "episodes": 26,
+    "rows": 6133
+   },
+   "store_laptop_and_headphones": {
+    "calls": 6632,
+    "episodes": 86,
+    "rows": 53151
+   },
+   "sweep_blocks": {
+    "calls": 1580,
+    "episodes": 56,
+    "rows": 41063
+   }
+  },
+  "raw_sha256": "686bbc888f9fe2519bb106b659d0803120eaf21449c57f1cab194fdaeba5b673",
+  "reach": {
+   "Motion.__call__": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.__init__": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.follow": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.park": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.take": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.transfer": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "aligned": [
+    "push_T",
+    "sweep_blocks"
+   ],
+   "arm_span": [
+    "pack_objects_into_box"
+   ],
+   "arrange": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size"
+   ],
+   "axes": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "azimuth": [
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sweep_blocks"
+   ],
+   "basis": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "blocks": [
+    "stack_blocks"
+   ],
+   "boxes": [
+    "hang_mugs",
+    "sort_nesting_dolls_by_size",
+    "store_laptop_and_headphones"
+   ],
+   "bread_pickup": [
+    "make_toast"
+   ],
+   "broom_turn": [
+    "sweep_blocks"
+   ],
+   "camera_in_hand": [
+    "hang_mugs"
+   ],
+   "close_lid": [
+    "store_laptop_and_headphones"
+   ],
+   "components": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "contact_frame": [
+    "pack_objects_into_box"
+   ],
+   "cost": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "cross_grip": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "crossing": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "crown_axis": [
+    "store_laptop_and_headphones"
+   ],
+   "crust_mask": [
+    "make_toast"
+   ],
+   "cubes": [
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "cuts": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "cycle": [
+    "make_toast",
+    "pour_liquid_into_cup"
+   ],
+   "desktop_transfer": [
+    "store_laptop_and_headphones"
+   ],
+   "dishes": [
+    "stack_bowls"
+   ],
+   "disk_gap": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "dock_target": [
+    "store_laptop_and_headphones"
+   ],
+   "doll_row": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "doll_shape": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "dolls": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "dust_check": [
+    "sweep_blocks"
+   ],
+   "dust_shaft": [
+    "sweep_blocks"
+   ],
+   "ease": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "edge_pose": [
+    "store_laptop_and_headphones"
+   ],
+   "episode": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "file_laptop": [
+    "store_laptop_and_headphones"
+   ],
+   "finish_band": [
+    "sweep_blocks"
+   ],
+   "finish_blocks": [
+    "sweep_blocks"
+   ],
+   "fold": [
+    "fold_clothes"
+   ],
+   "gap_xy": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "gather_lip": [
+    "sweep_blocks"
+   ],
+   "glyphs": [
+    "arrange_largest_number"
+   ],
+   "grasp_cycle": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "grid_xy": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "group": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "hand": [
+    "store_laptop_and_headphones"
+   ],
+   "hands": [
+    "arrange_largest_number",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "hang": [
+    "hang_mugs"
+   ],
+   "heading": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "held": [
+    "sweep_blocks"
+   ],
+   "hinge_path": [
+    "push_T"
+   ],
+   "hsv": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "ik": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "jaw": [
+    "arrange_largest_number",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "sweep_blocks"
+   ],
+   "joint_path": [
+    "hang_mugs",
+    "make_toast",
+    "push_T"
+   ],
+   "labels_for": [
+    "hang_mugs",
+    "make_toast"
+   ],
+   "lip_shaft": [
+    "sweep_blocks"
+   ],
+   "load_axes": [
+    "pack_objects_into_box"
+   ],
+   "long_side": [
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "metric": [
+    "fold_clothes",
+    "make_toast",
+    "pack_objects_into_box",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "metric32": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "morph": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "mug_clearance": [
+    "hang_mugs"
+   ],
+   "mug_contours": [
+    "hang_mugs"
+   ],
+   "mug_ends": [
+    "hang_mugs"
+   ],
+   "mug_handles": [
+    "hang_mugs"
+   ],
+   "mug_pair": [
+    "hang_mugs"
+   ],
+   "mug_plan": [
+    "hang_mugs"
+   ],
+   "mug_rack": [
+    "hang_mugs"
+   ],
+   "mug_sight": [
+    "hang_mugs"
+   ],
+   "mug_thread": [
+    "hang_mugs"
+   ],
+   "mug_views": [
+    "hang_mugs"
+   ],
+   "nest_box": [
+    "pack_objects_into_box"
+   ],
+   "nest_clear": [
+    "pack_objects_into_box"
+   ],
+   "nest_handle": [
+    "pack_objects_into_box"
+   ],
+   "nest_head": [
+    "pack_objects_into_box"
+   ],
+   "nest_item": [
+    "pack_objects_into_box"
+   ],
+   "nest_path": [
+    "pack_objects_into_box"
+   ],
+   "nest_pinch": [
+    "pack_objects_into_box"
+   ],
+   "nest_receive": [
+    "pack_objects_into_box"
+   ],
+   "nest_relay": [
+    "pack_objects_into_box"
+   ],
+   "nest_room": [
+    "pack_objects_into_box"
+   ],
+   "nest_routes": [
+    "pack_objects_into_box"
+   ],
+   "nest_scene": [
+    "pack_objects_into_box"
+   ],
+   "nest_watch": [
+    "pack_objects_into_box"
+   ],
+   "notches": [
+    "arrange_largest_number",
+    "fold_clothes"
+   ],
+   "nudge": [
+    "push_T"
+   ],
+   "objects": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "one_arm": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "opening_map": [
+    "hang_mugs"
+   ],
+   "orient": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "outlines": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "overhead": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "pack": [
+    "pack_objects_into_box"
+   ],
+   "pack_path": [
+    "pack_objects_into_box"
+   ],
+   "pads": [
+    "arrange_largest_number"
+   ],
+   "pan_frame": [
+    "sweep_blocks"
+   ],
+   "panels": [
+    "make_toast",
+    "store_laptop_and_headphones"
+   ],
+   "peg_distance": [
+    "hang_mugs"
+   ],
+   "perp": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pick_path": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "pieces": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pivot_path": [
+    "push_T"
+   ],
+   "pivot_pose": [
+    "push_T"
+   ],
+   "plane_xy": [
+    "pack_objects_into_box",
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "policy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pour": [
+    "pour_liquid_into_cup"
+   ],
+   "projected": [
+    "arrange_largest_number",
+    "make_toast",
+    "store_laptop_and_headphones"
+   ],
+   "put_down": [
+    "sweep_blocks"
+   ],
+   "ramp": [
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "ranked": [
+    "hang_mugs",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones"
+   ],
+   "reach_at": [
+    "sweep_blocks"
+   ],
+   "regions": [
+    "push_T",
+    "sweep_blocks"
+   ],
+   "rims": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_bowls"
+   ],
+   "rotate_axes": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "scoop_brush": [
+    "sweep_blocks"
+   ],
+   "scoop_handoff": [
+    "sweep_blocks"
+   ],
+   "scoop_lane": [
+    "sweep_blocks"
+   ],
+   "scoop_path": [
+    "sweep_blocks"
+   ],
+   "scoop_pick": [
+    "sweep_blocks"
+   ],
+   "scoop_plan": [
+    "sweep_blocks"
+   ],
+   "sites": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "slot_offset": [
+    "make_toast"
+   ],
+   "slot_recovery": [
+    "make_toast"
+   ],
+   "span_center": [
+    "arrange_largest_number",
+    "make_toast",
+    "pack_objects_into_box",
+    "stack_bowls",
+    "sweep_blocks"
+   ],
+   "spin": [
+    "pour_liquid_into_cup",
+    "push_T"
+   ],
+   "stack": [
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "store_gear": [
+    "store_laptop_and_headphones"
+   ],
+   "strip_samples": [
+    "sweep_blocks"
+   ],
+   "stroke_candidates": [
+    "arrange_largest_number"
+   ],
+   "supports": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "sweep": [
+    "sweep_blocks"
+   ],
+   "sweep_tools": [
+    "sweep_blocks"
+   ],
+   "toast": [
+    "make_toast"
+   ],
+   "toast_flight": [
+    "make_toast"
+   ],
+   "toast_rack": [
+    "make_toast"
+   ],
+   "toast_rim": [
+    "make_toast"
+   ],
+   "toast_shift": [
+    "make_toast"
+   ],
+   "together": [
+    "sweep_blocks"
+   ],
+   "tool_pitch": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "travel_time": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size"
+   ],
+   "turn_to": [
+    "push_T"
+   ],
+   "unit": [
+    "hang_mugs",
+    "store_laptop_and_headphones"
+   ],
+   "uv": [
+    "hang_mugs",
+    "make_toast",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "vessels": [
+    "pour_liquid_into_cup"
+   ],
+   "visible": [
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "sweep_blocks"
+   ],
+   "worktop": [
+    "store_laptop_and_headphones"
+   ],
+   "wrist": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "wrist_spin": [
+    "hang_mugs"
+   ],
+   "wrists": [
+    "hang_mugs",
+    "pack_objects_into_box",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "xy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ]
+  },
+  "readable": 121912,
+  "residual": {
+   "filtered_lines": 1204,
+   "filtered_shared_lines": 44,
+   "filtered_shared_token_bytes": 962,
+   "filtered_single_lines": 1131,
+   "filtered_single_token_bytes": 31857,
+   "filtered_token_bytes": 33329,
+   "filtered_unseen_lines": 29,
+   "filtered_unseen_token_bytes": 510,
+   "lines": 1894,
+   "shared_lines": 114,
+   "shared_token_bytes": 3299,
+   "single_lines": 1740,
+   "single_token_bytes": 53712,
+   "token_bytes": 57902,
+   "unseen_lines": 40,
+   "unseen_token_bytes": 891
+  }
+ },
+ "w03": {
+  "command_sha256": "31604de62b1ccd4d082b4676002134e721ac56cbe2e41424d7c76aa2b4998874",
+  "compact": 49884,
+  "compact_sha256": "c31c613c5092d263909498bce5927557532acf67040265dfc12d2401ec5b740a",
+  "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+  "cost": {
+   "arrange_largest_number": 1962,
+   "fold_clothes": 984,
+   "hang_mugs": 7178,
+   "make_toast": 4300,
+   "module": 1685,
+   "pack_objects_into_box": 8236,
+   "pour_liquid_into_cup": 1317,
+   "push_T": 1715,
+   "shared": 9265,
+   "sort_nesting_dolls_by_size": 1613,
+   "stack_blocks": 575,
+   "stack_bowls": 434,
+   "store_laptop_and_headphones": 3554,
+   "sweep_blocks": 7066
+  },
+  "decisions": {
+   "Motion.transfer": {
+    "compact": 192,
+    "shared_lines": 6,
+    "shared_token_bytes": 192,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "arrange": {
+    "compact": 835,
+    "shared_lines": 17,
+    "shared_token_bytes": 549,
+    "tasks": [
+     "arrange_largest_number",
+     "sort_nesting_dolls_by_size"
+    ]
+   },
+   "group": {
+    "compact": 440,
+    "shared_lines": 19,
+    "shared_token_bytes": 579,
+    "tasks": [
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "pick_path": {
+    "compact": 651,
+    "shared_lines": 27,
+    "shared_token_bytes": 796,
+    "tasks": [
+     "arrange_largest_number",
+     "pack_objects_into_box",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "stack": {
+    "compact": 801,
+    "shared_lines": 29,
+    "shared_token_bytes": 861,
+    "tasks": [
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   },
+   "supports": {
+    "compact": 148,
+    "shared_lines": 6,
+    "shared_token_bytes": 200,
+    "tasks": [
+     "pack_objects_into_box",
+     "sort_nesting_dolls_by_size",
+     "stack_blocks",
+     "stack_bowls"
+    ]
+   }
+  },
+  "excluded": [
+   "Motion.__call__",
+   "Motion.__init__",
+   "Motion.follow",
+   "Motion.park",
+   "Motion.take",
+   "aligned",
+   "arm_span",
+   "axes",
+   "azimuth",
+   "basis",
+   "blocks",
+   "box_frame",
+   "boxes",
+   "change_window",
+   "components",
+   "cost",
+   "cross_grip",
+   "crust_mask",
+   "cubes",
+   "cycle",
+   "dishes",
+   "disk_gap",
+   "ease",
+   "episode",
+   "gap_xy",
+   "grasp_cycle",
+   "grid_xy",
+   "hand_rays",
+   "hands",
+   "heading",
+   "held",
+   "hsv",
+   "ik",
+   "jaw",
+   "joint_path",
+   "labels_for",
+   "load_axes",
+   "long_side",
+   "metric",
+   "metric32",
+   "middle",
+   "morph",
+   "notches",
+   "objects",
+   "one_arm",
+   "opening_map",
+   "orient",
+   "outlines",
+   "overhead",
+   "pan_frame",
+   "panels",
+   "peg_distance",
+   "perp",
+   "pieces",
+   "plane_xy",
+   "policy",
+   "projected",
+   "ramp",
+   "ranked",
+   "reach_at",
+   "regions",
+   "rims",
+   "rotate_axes",
+   "sites",
+   "span_center",
+   "spin",
+   "strip_samples",
+   "tool_pitch",
+   "travel_time",
+   "turn_to",
+   "unit",
+   "uv",
+   "visible",
+   "wrist",
+   "wrist_spin",
+   "wrists",
+   "xy"
+  ],
+  "lines": {
+   "filtered_lines": 1314,
+   "filtered_shared_lines": 201,
+   "filtered_shared_token_bytes": 5766,
+   "filtered_single_lines": 1089,
+   "filtered_single_token_bytes": 30497,
+   "filtered_token_bytes": 36722,
+   "filtered_unseen_lines": 24,
+   "filtered_unseen_token_bytes": 459,
+   "lines": 2061,
+   "shared_lines": 332,
+   "shared_token_bytes": 10395,
+   "single_lines": 1694,
+   "single_token_bytes": 53402,
+   "token_bytes": 64633,
+   "unseen_lines": 35,
+   "unseen_token_bytes": 836
+  },
+  "per_task": {
+   "arrange_largest_number": {
+    "calls": 646,
+    "episodes": 32,
+    "rows": 15149
+   },
+   "fold_clothes": {
+    "calls": 320,
+    "episodes": 23,
+    "rows": 8326
+   },
+   "hang_mugs": {
+    "calls": 1740,
+    "episodes": 65,
+    "rows": 43192
+   },
+   "make_toast": {
+    "calls": 1907,
+    "episodes": 53,
+    "rows": 52868
+   },
+   "pack_objects_into_box": {
+    "calls": 1834,
+    "episodes": 54,
+    "rows": 49268
+   },
+   "pour_liquid_into_cup": {
+    "calls": 264,
+    "episodes": 29,
+    "rows": 7179
+   },
+   "push_T": {
+    "calls": 118,
+    "episodes": 17,
+    "rows": 2658
+   },
+   "sort_nesting_dolls_by_size": {
+    "calls": 1871,
+    "episodes": 59,
+    "rows": 30252
+   },
+   "stack_blocks": {
+    "calls": 89,
+    "episodes": 11,
+    "rows": 1967
+   },
+   "stack_bowls": {
+    "calls": 268,
+    "episodes": 26,
+    "rows": 6133
+   },
+   "store_laptop_and_headphones": {
+    "calls": 6632,
+    "episodes": 86,
+    "rows": 53151
+   },
+   "sweep_blocks": {
+    "calls": 1580,
+    "episodes": 56,
+    "rows": 41063
+   }
+  },
+  "raw_sha256": "1303f5ac509d1eec4acc8ed42d516ece7187d2d3ff73de38239ba3bb1c63d112",
+  "reach": {
+   "Motion.__call__": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.__init__": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.follow": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.park": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.take": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "Motion.transfer": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "aligned": [
+    "push_T",
+    "sweep_blocks"
+   ],
+   "arm_span": [
+    "pack_objects_into_box"
+   ],
+   "arrange": [
+    "arrange_largest_number",
+    "sort_nesting_dolls_by_size"
+   ],
+   "axes": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "azimuth": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sweep_blocks"
+   ],
+   "band_top": [
+    "store_laptop_and_headphones"
+   ],
+   "basis": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "blocks": [
+    "stack_blocks"
+   ],
+   "box_frame": [
+    "pack_objects_into_box"
+   ],
+   "boxes": [
+    "hang_mugs",
+    "sort_nesting_dolls_by_size",
+    "store_laptop_and_headphones"
+   ],
+   "bread_pickup": [
+    "make_toast"
+   ],
+   "broom_turn": [
+    "sweep_blocks"
+   ],
+   "change_window": [
+    "hang_mugs"
+   ],
+   "components": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "cost": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "cross_grip": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "crossing": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "crust_mask": [
+    "make_toast"
+   ],
+   "cubes": [
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "cuts": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "cycle": [
+    "make_toast",
+    "pour_liquid_into_cup"
+   ],
+   "desktop_scene": [
+    "store_laptop_and_headphones"
+   ],
+   "desktop_transfer": [
+    "store_laptop_and_headphones"
+   ],
+   "dishes": [
+    "stack_bowls"
+   ],
+   "disk_gap": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "doll_row": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "doll_shape": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "dolls": [
+    "sort_nesting_dolls_by_size"
+   ],
+   "dust_check": [
+    "sweep_blocks"
+   ],
+   "dust_shaft": [
+    "sweep_blocks"
+   ],
+   "ease": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "episode": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "finish_band": [
+    "sweep_blocks"
+   ],
+   "finish_blocks": [
+    "sweep_blocks"
+   ],
+   "fold": [
+    "fold_clothes"
+   ],
+   "gap_xy": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "sweep_blocks"
+   ],
+   "gather_lip": [
+    "sweep_blocks"
+   ],
+   "glyphs": [
+    "arrange_largest_number"
+   ],
+   "grasp_cycle": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "grid_xy": [
+    "make_toast",
+    "sweep_blocks"
+   ],
+   "group": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "hand": [
+    "store_laptop_and_headphones"
+   ],
+   "hand_rays": [
+    "hang_mugs"
+   ],
+   "hands": [
+    "arrange_largest_number",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "hang": [
+    "hang_mugs"
+   ],
+   "heading": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "held": [
+    "sweep_blocks"
+   ],
+   "hinge_path": [
+    "push_T"
+   ],
+   "hsv": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "ik": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "jaw": [
+    "arrange_largest_number",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "sweep_blocks"
+   ],
+   "joint_path": [
+    "hang_mugs",
+    "make_toast",
+    "push_T"
+   ],
+   "labels_for": [
+    "make_toast"
+   ],
+   "lip_shaft": [
+    "sweep_blocks"
+   ],
+   "load_axes": [
+    "pack_objects_into_box"
+   ],
+   "long_side": [
+    "make_toast",
+    "pack_objects_into_box",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "metric": [
+    "fold_clothes",
+    "make_toast",
+    "pack_objects_into_box",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "metric32": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "middle": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "morph": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "mug_assign": [
+    "hang_mugs"
+   ],
+   "mug_clearance": [
+    "hang_mugs"
+   ],
+   "mug_contours": [
+    "hang_mugs"
+   ],
+   "mug_ends": [
+    "hang_mugs"
+   ],
+   "mug_handles": [
+    "hang_mugs"
+   ],
+   "mug_pair": [
+    "hang_mugs"
+   ],
+   "mug_rack": [
+    "hang_mugs"
+   ],
+   "mug_sight": [
+    "hang_mugs"
+   ],
+   "mug_thread": [
+    "hang_mugs"
+   ],
+   "mug_views": [
+    "hang_mugs"
+   ],
+   "nest_box": [
+    "pack_objects_into_box"
+   ],
+   "nest_contact": [
+    "pack_objects_into_box"
+   ],
+   "nest_item": [
+    "pack_objects_into_box"
+   ],
+   "nest_path": [
+    "pack_objects_into_box"
+   ],
+   "nest_receive": [
+    "pack_objects_into_box"
+   ],
+   "nest_room": [
+    "pack_objects_into_box"
+   ],
+   "nest_routes": [
+    "pack_objects_into_box"
+   ],
+   "nest_scene": [
+    "pack_objects_into_box"
+   ],
+   "nest_watch": [
+    "pack_objects_into_box"
+   ],
+   "notches": [
+    "arrange_largest_number",
+    "fold_clothes"
+   ],
+   "nudge": [
+    "push_T"
+   ],
+   "objects": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "one_arm": [
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "opening_map": [
+    "hang_mugs"
+   ],
+   "orient": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "outlines": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "overhead": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "pack": [
+    "pack_objects_into_box"
+   ],
+   "package_path": [
+    "pack_objects_into_box"
+   ],
+   "pads": [
+    "arrange_largest_number"
+   ],
+   "pan_frame": [
+    "sweep_blocks"
+   ],
+   "panels": [
+    "make_toast",
+    "store_laptop_and_headphones"
+   ],
+   "peg_distance": [
+    "hang_mugs"
+   ],
+   "perp": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pick_path": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "pickup": [
+    "pack_objects_into_box"
+   ],
+   "pieces": [
+    "arrange_largest_number",
+    "pack_objects_into_box",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pivot_path": [
+    "push_T"
+   ],
+   "pivot_pose": [
+    "push_T"
+   ],
+   "plane_xy": [
+    "pack_objects_into_box",
+    "stack_blocks",
+    "sweep_blocks"
+   ],
+   "policy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "pour": [
+    "pour_liquid_into_cup"
+   ],
+   "projected": [
+    "arrange_largest_number",
+    "make_toast",
+    "store_laptop_and_headphones"
+   ],
+   "put_down": [
+    "sweep_blocks"
+   ],
+   "ramp": [
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "ranked": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones"
+   ],
+   "reach_at": [
+    "sweep_blocks"
+   ],
+   "regions": [
+    "push_T",
+    "sweep_blocks"
+   ],
+   "rims": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "stack_bowls"
+   ],
+   "rotate_axes": [
+    "hang_mugs",
+    "make_toast",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "scoop_brush": [
+    "sweep_blocks"
+   ],
+   "scoop_handoff": [
+    "sweep_blocks"
+   ],
+   "scoop_lane": [
+    "sweep_blocks"
+   ],
+   "scoop_path": [
+    "sweep_blocks"
+   ],
+   "scoop_pick": [
+    "sweep_blocks"
+   ],
+   "scoop_plan": [
+    "sweep_blocks"
+   ],
+   "sites": [
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "span_center": [
+    "arrange_largest_number",
+    "make_toast",
+    "pack_objects_into_box",
+    "stack_bowls",
+    "sweep_blocks"
+   ],
+   "spin": [
+    "pour_liquid_into_cup",
+    "push_T"
+   ],
+   "stack": [
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "store_gear": [
+    "store_laptop_and_headphones"
+   ],
+   "strip_samples": [
+    "sweep_blocks"
+   ],
+   "stroke_candidates": [
+    "arrange_largest_number"
+   ],
+   "supports": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "sweep": [
+    "sweep_blocks"
+   ],
+   "sweep_tools": [
+    "sweep_blocks"
+   ],
+   "toast": [
+    "make_toast"
+   ],
+   "toast_flight": [
+    "make_toast"
+   ],
+   "toast_rim": [
+    "make_toast"
+   ],
+   "toast_shift": [
+    "make_toast"
+   ],
+   "together": [
+    "sweep_blocks"
+   ],
+   "tool_pitch": [
+    "arrange_largest_number",
+    "hang_mugs",
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls"
+   ],
+   "travel_time": [
+    "pack_objects_into_box",
+    "sort_nesting_dolls_by_size"
+   ],
+   "turn_to": [
+    "push_T"
+   ],
+   "unit": [
+    "hang_mugs",
+    "store_laptop_and_headphones"
+   ],
+   "uv": [
+    "hang_mugs",
+    "make_toast",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "vessels": [
+    "pour_liquid_into_cup"
+   ],
+   "visible": [
+    "hang_mugs",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "wrist": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ],
+   "wrist_spin": [
+    "hang_mugs"
+   ],
+   "wrists": [
+    "hang_mugs",
+    "pack_objects_into_box",
+    "push_T",
+    "sweep_blocks"
+   ],
+   "xy": [
+    "arrange_largest_number",
+    "fold_clothes",
+    "hang_mugs",
+    "make_toast",
+    "pack_objects_into_box",
+    "pour_liquid_into_cup",
+    "push_T",
+    "sort_nesting_dolls_by_size",
+    "stack_blocks",
+    "stack_bowls",
+    "store_laptop_and_headphones",
+    "sweep_blocks"
+   ]
+  },
+  "readable": 116292,
+  "residual": {
+   "filtered_lines": 1089,
+   "filtered_shared_lines": 44,
+   "filtered_shared_token_bytes": 1029,
+   "filtered_single_lines": 1024,
+   "filtered_single_token_bytes": 28547,
+   "filtered_token_bytes": 30010,
+   "filtered_unseen_lines": 21,
+   "filtered_unseen_token_bytes": 434,
+   "lines": 1747,
+   "shared_lines": 104,
+   "shared_token_bytes": 3177,
+   "single_lines": 1611,
+   "single_token_bytes": 50783,
+   "token_bytes": 54771,
+   "unseen_lines": 32,
+   "unseen_token_bytes": 811
+  }
+ }
+}

@@ -1,0 +1,453 @@
+{
+  "changes": {
+    "control": {
+      "arrange_largest_number": {
+        "end": 0,
+        "equal": 32,
+        "length": 0,
+        "value": 0
+      },
+      "fold_clothes": {
+        "end": 0,
+        "equal": 23,
+        "length": 0,
+        "value": 0
+      },
+      "hang_mugs": {
+        "end": 0,
+        "equal": 65,
+        "length": 0,
+        "value": 0
+      },
+      "make_toast": {
+        "end": 0,
+        "equal": 53,
+        "length": 0,
+        "value": 0
+      },
+      "pack_objects_into_box": {
+        "end": 0,
+        "equal": 54,
+        "length": 0,
+        "value": 0
+      },
+      "pour_liquid_into_cup": {
+        "end": 0,
+        "equal": 29,
+        "length": 0,
+        "value": 0
+      },
+      "push_T": {
+        "end": 0,
+        "equal": 17,
+        "length": 0,
+        "value": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "end": 0,
+        "equal": 59,
+        "length": 0,
+        "value": 0
+      },
+      "stack_blocks": {
+        "end": 0,
+        "equal": 11,
+        "length": 0,
+        "value": 0
+      },
+      "stack_bowls": {
+        "end": 0,
+        "equal": 26,
+        "length": 0,
+        "value": 0
+      },
+      "store_laptop_and_headphones": {
+        "end": 0,
+        "equal": 86,
+        "length": 0,
+        "value": 0
+      },
+      "sweep_blocks": {
+        "end": 0,
+        "equal": 56,
+        "length": 0,
+        "value": 0
+      }
+    },
+    "first arm": {
+      "arrange_largest_number": {
+        "end": 0,
+        "equal": 30,
+        "length": 0,
+        "value": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "end": 0,
+        "equal": 57,
+        "length": 0,
+        "value": 0
+      },
+      "stack_blocks": {
+        "end": 0,
+        "equal": 9,
+        "length": 0,
+        "value": 0
+      },
+      "stack_bowls": {
+        "end": 0,
+        "equal": 24,
+        "length": 0,
+        "value": 0
+      }
+    },
+    "first scale": {
+      "sort_nesting_dolls_by_size": {
+        "end": 0,
+        "equal": 57,
+        "length": 0,
+        "value": 0
+      },
+      "stack_blocks": {
+        "end": 0,
+        "equal": 9,
+        "length": 0,
+        "value": 0
+      },
+      "stack_bowls": {
+        "end": 0,
+        "equal": 24,
+        "length": 0,
+        "value": 0
+      }
+    },
+    "first support": {
+      "pack_objects_into_box": {
+        "end": 0,
+        "equal": 7,
+        "length": 0,
+        "value": 46
+      },
+      "sort_nesting_dolls_by_size": {
+        "end": 0,
+        "equal": 9,
+        "length": 0,
+        "value": 32
+      },
+      "stack_blocks": {
+        "end": 0,
+        "equal": 0,
+        "length": 0,
+        "value": 3
+      },
+      "stack_bowls": {
+        "end": 0,
+        "equal": 0,
+        "length": 0,
+        "value": 1
+      }
+    },
+    "ignore footprint": {
+      "sort_nesting_dolls_by_size": {
+        "end": 0,
+        "equal": 57,
+        "length": 0,
+        "value": 0
+      },
+      "stack_blocks": {
+        "end": 0,
+        "equal": 9,
+        "length": 0,
+        "value": 0
+      },
+      "stack_bowls": {
+        "end": 0,
+        "equal": 24,
+        "length": 0,
+        "value": 0
+      }
+    },
+    "no half-turn": {
+      "arrange_largest_number": {
+        "end": 0,
+        "equal": 30,
+        "length": 0,
+        "value": 0
+      },
+      "pack_objects_into_box": {
+        "end": 0,
+        "equal": 54,
+        "length": 0,
+        "value": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "end": 0,
+        "equal": 57,
+        "length": 0,
+        "value": 0
+      },
+      "stack_blocks": {
+        "end": 0,
+        "equal": 9,
+        "length": 0,
+        "value": 0
+      },
+      "stack_bowls": {
+        "end": 0,
+        "equal": 3,
+        "length": 0,
+        "value": 21
+      }
+    },
+    "no pad guard": {
+      "arrange_largest_number": {
+        "end": 0,
+        "equal": 24,
+        "length": 0,
+        "value": 6
+      },
+      "pack_objects_into_box": {
+        "end": 0,
+        "equal": 54,
+        "length": 0,
+        "value": 0
+      },
+      "sort_nesting_dolls_by_size": {
+        "end": 0,
+        "equal": 57,
+        "length": 0,
+        "value": 0
+      },
+      "stack_blocks": {
+        "end": 0,
+        "equal": 9,
+        "length": 0,
+        "value": 0
+      },
+      "stack_bowls": {
+        "end": 0,
+        "equal": 24,
+        "length": 0,
+        "value": 0
+      }
+    },
+    "no smoothing": {
+      "arrange_largest_number": {
+        "end": 0,
+        "equal": 4,
+        "length": 0,
+        "value": 28
+      },
+      "fold_clothes": {
+        "end": 0,
+        "equal": 2,
+        "length": 0,
+        "value": 21
+      },
+      "hang_mugs": {
+        "end": 0,
+        "equal": 2,
+        "length": 0,
+        "value": 63
+      },
+      "make_toast": {
+        "end": 0,
+        "equal": 2,
+        "length": 0,
+        "value": 51
+      },
+      "pack_objects_into_box": {
+        "end": 0,
+        "equal": 3,
+        "length": 0,
+        "value": 51
+      },
+      "pour_liquid_into_cup": {
+        "end": 0,
+        "equal": 2,
+        "length": 0,
+        "value": 27
+      },
+      "push_T": {
+        "end": 0,
+        "equal": 2,
+        "length": 0,
+        "value": 15
+      },
+      "sort_nesting_dolls_by_size": {
+        "end": 0,
+        "equal": 2,
+        "length": 0,
+        "value": 57
+      },
+      "stack_blocks": {
+        "end": 0,
+        "equal": 6,
+        "length": 0,
+        "value": 5
+      },
+      "stack_bowls": {
+        "end": 0,
+        "equal": 2,
+        "length": 0,
+        "value": 24
+      },
+      "store_laptop_and_headphones": {
+        "end": 0,
+        "equal": 2,
+        "length": 0,
+        "value": 84
+      },
+      "sweep_blocks": {
+        "end": 0,
+        "equal": 2,
+        "length": 0,
+        "value": 54
+      }
+    }
+  },
+  "corpus": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+  "opening": {
+    "changed": {
+      "control": {
+        "arrange_largest_number": 0,
+        "fold_clothes": 0,
+        "hang_mugs": 0,
+        "make_toast": 0,
+        "pack_objects_into_box": 0,
+        "pour_liquid_into_cup": 0,
+        "push_T": 0,
+        "sort_nesting_dolls_by_size": 0,
+        "stack_blocks": 0,
+        "stack_bowls": 0,
+        "store_laptop_and_headphones": 0,
+        "sweep_blocks": 0
+      },
+      "first arm": {
+        "arrange_largest_number": 0,
+        "fold_clothes": 0,
+        "hang_mugs": 0,
+        "make_toast": 0,
+        "pack_objects_into_box": 0,
+        "pour_liquid_into_cup": 0,
+        "push_T": 0,
+        "sort_nesting_dolls_by_size": 0,
+        "stack_blocks": 0,
+        "stack_bowls": 0,
+        "store_laptop_and_headphones": 0,
+        "sweep_blocks": 0
+      },
+      "first scale": {
+        "arrange_largest_number": 0,
+        "fold_clothes": 0,
+        "hang_mugs": 0,
+        "make_toast": 0,
+        "pack_objects_into_box": 0,
+        "pour_liquid_into_cup": 0,
+        "push_T": 0,
+        "sort_nesting_dolls_by_size": 0,
+        "stack_blocks": 0,
+        "stack_bowls": 0,
+        "store_laptop_and_headphones": 0,
+        "sweep_blocks": 0
+      },
+      "first support": {
+        "arrange_largest_number": 0,
+        "fold_clothes": 0,
+        "hang_mugs": 0,
+        "make_toast": 0,
+        "pack_objects_into_box": 3,
+        "pour_liquid_into_cup": 0,
+        "push_T": 0,
+        "sort_nesting_dolls_by_size": 0,
+        "stack_blocks": 0,
+        "stack_bowls": 4,
+        "store_laptop_and_headphones": 0,
+        "sweep_blocks": 0
+      },
+      "ignore footprint": {
+        "arrange_largest_number": 0,
+        "fold_clothes": 0,
+        "hang_mugs": 0,
+        "make_toast": 0,
+        "pack_objects_into_box": 0,
+        "pour_liquid_into_cup": 0,
+        "push_T": 0,
+        "sort_nesting_dolls_by_size": 0,
+        "stack_blocks": 2,
+        "stack_bowls": 0,
+        "store_laptop_and_headphones": 0,
+        "sweep_blocks": 0
+      },
+      "no half-turn": {
+        "arrange_largest_number": 0,
+        "fold_clothes": 0,
+        "hang_mugs": 0,
+        "make_toast": 0,
+        "pack_objects_into_box": 0,
+        "pour_liquid_into_cup": 0,
+        "push_T": 0,
+        "sort_nesting_dolls_by_size": 0,
+        "stack_blocks": 0,
+        "stack_bowls": 10,
+        "store_laptop_and_headphones": 0,
+        "sweep_blocks": 0
+      },
+      "no pad guard": {
+        "arrange_largest_number": 0,
+        "fold_clothes": 0,
+        "hang_mugs": 0,
+        "make_toast": 0,
+        "pack_objects_into_box": 0,
+        "pour_liquid_into_cup": 0,
+        "push_T": 0,
+        "sort_nesting_dolls_by_size": 0,
+        "stack_blocks": 0,
+        "stack_bowls": 0,
+        "store_laptop_and_headphones": 0,
+        "sweep_blocks": 0
+      },
+      "no smoothing": {
+        "arrange_largest_number": 5,
+        "fold_clothes": 20,
+        "hang_mugs": 20,
+        "make_toast": 20,
+        "pack_objects_into_box": 0,
+        "pour_liquid_into_cup": 20,
+        "push_T": 20,
+        "sort_nesting_dolls_by_size": 20,
+        "stack_blocks": 7,
+        "stack_bowls": 20,
+        "store_laptop_and_headphones": 20,
+        "sweep_blocks": 20
+      }
+    },
+    "corpus": "3e4ae539db183090938d356e567f5241f27d0e2918205e71a7def01ddb2f3127",
+    "stream": "cab66c64ee4487ecfa3cf9b020cf5c838bf760d404cbe67904fe36f817d2b556"
+  },
+  "source": "1303f5ac509d1eec4acc8ed42d516ece7187d2d3ff73de38239ba3bb1c63d112",
+  "stream": "31604de62b1ccd4d082b4676002134e721ac56cbe2e41424d7c76aa2b4998874",
+  "tests": {
+    "control": "2f8eb85d1cefc7dde0f06d6a0eb350ceb22b6c9600191fc112b38782b08d7b56",
+    "first arm": "36042ba042c7761038e3c2dc9171adebcd263f71e8c6751408ed8e94846c3336",
+    "first scale": "79dff415d5532a2ecb5101110ea8f4dc74fc8cc4bbadcb00a7b05dcf96afb33c",
+    "first support": "de222e5ab007d11c1f343e3455d3a272b3a87aaa77d673964fc3f81f35bde6ec",
+    "ignore footprint": "fe83f72f5ed1665e6b7baaef9ea1962403df0812f639242890b2c616ae0cf71e",
+    "no half-turn": "ec7ee0253b4bde8812f8e007aaf4e98257adf0124eae268c1ae78876488b8a12",
+    "no pad guard": "e7638b09edbf670059c0babd1eada7bad4511801ccfa273591be538aa2c19c17",
+    "no smoothing": "e2775dfc9ab6bdffd12b0231c3ed250e266ae58f992be2bfef85c7d10fdee25e"
+  },
+  "totals": {
+    "arrange_largest_number": 32,
+    "fold_clothes": 23,
+    "hang_mugs": 65,
+    "make_toast": 53,
+    "pack_objects_into_box": 54,
+    "pour_liquid_into_cup": 29,
+    "push_T": 17,
+    "sort_nesting_dolls_by_size": 59,
+    "stack_blocks": 11,
+    "stack_bowls": 26,
+    "store_laptop_and_headphones": 86,
+    "sweep_blocks": 56
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "batches": 52,
+  "calls": 17349,
+  "capacity": 10,
+  "command_sha256": "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87",
+  "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+  "ended": 161,
+  "freeze_sha256": "7289f9eed91ff47e9a29588498b9f66b91129f2a129a243e3b41e5aa560b4c44",
+  "policy_sha256": "50f00402c61f255b7c371a1a611aeafb579f76355444a6bf3f1745019aa39501",
+  "recordings": 511,
+  "rows": 311936
+}

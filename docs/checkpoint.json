@@ -1,0 +1,39 @@
+{
+  "comparison": "continuation/comparisons/w03.json",
+  "comparison_sha256": "fc0ffcad6bee9b0eedafed673ae4d28f88dbb63bfb1443a9a0e424bf2269da79",
+  "interleave": {
+    "batches": 52,
+    "calls": 17269,
+    "capacity": 10,
+    "command_sha256": "31604de62b1ccd4d082b4676002134e721ac56cbe2e41424d7c76aa2b4998874",
+    "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+    "ended": 160,
+    "freeze_sha256": "fce00c8fb861207ece539e18923495cba419de1a0291234f2321a432cb9ef325",
+    "policy_sha256": "c31c613c5092d263909498bce5927557532acf67040265dfc12d2401ec5b740a",
+    "recordings": 511,
+    "rows": 311206
+  },
+  "parity": {
+    "command_sha256": [
+      "31604de62b1ccd4d082b4676002134e721ac56cbe2e41424d7c76aa2b4998874",
+      "31604de62b1ccd4d082b4676002134e721ac56cbe2e41424d7c76aa2b4998874"
+    ],
+    "compared_calls": 17269,
+    "complete": 71,
+    "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+    "different": 0,
+    "frames": 18189,
+    "policy_sha256": [
+      "1303f5ac509d1eec4acc8ed42d516ece7187d2d3ff73de38239ba3bb1c63d112",
+      "c31c613c5092d263909498bce5927557532acf67040265dfc12d2401ec5b740a"
+    ],
+    "rows": [
+      311206,
+      311206
+    ],
+    "total": 511
+  },
+  "policy_bytes": 49884,
+  "source": "reference/final.py",
+  "source_bytes": 116292
+}

@@ -1,0 +1,2811 @@
+[
+  {
+    "accounting": "Whole UTF-8 lines from first decorator or def through body end, including nested code once. Remaining bytes are module_bytes.",
+    "calls": 17349,
+    "command_sha256": "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87",
+    "complete": 80,
+    "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+    "frames": 18189,
+    "functions": [
+      {
+        "bytes": 236,
+        "line": 6,
+        "name": "xy",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1440,
+        "line": 15,
+        "name": "ik",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 121,
+        "line": 62,
+        "name": "uv",
+        "tasks": [
+          "hang_mugs",
+          "make_toast",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 61,
+        "line": 67,
+        "name": "jaw",
+        "tasks": [
+          "arrange_largest_number",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 58,
+        "line": 70,
+        "name": "cost",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1470,
+        "line": 73,
+        "name": "pick_path",
+        "tasks": [
+          "arrange_largest_number",
+          "pack_objects_into_box",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 73,
+        "line": 115,
+        "name": "Motion.__init__",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 314,
+        "line": 119,
+        "name": "Motion.go",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 120,
+        "line": 129,
+        "name": "Motion.take",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 151,
+        "line": 133,
+        "name": "Motion.park",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 496,
+        "line": 139,
+        "name": "Motion.transfer",
+        "tasks": [
+          "arrange_largest_number",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 619,
+        "line": 150,
+        "name": "objects",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1818,
+        "line": 163,
+        "name": "rims",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "pour_liquid_into_cup",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 1104,
+        "line": 202,
+        "name": "faces",
+        "tasks": []
+      },
+      {
+        "bytes": 251,
+        "line": 233,
+        "name": "pieces",
+        "tasks": [
+          "arrange_largest_number",
+          "pack_objects_into_box",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 383,
+        "line": 239,
+        "name": "cubes",
+        "tasks": [
+          "stack_blocks",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 250,
+        "line": 250,
+        "name": "tabletop",
+        "tasks": [
+          "stack_blocks"
+        ]
+      },
+      {
+        "bytes": 1019,
+        "line": 256,
+        "name": "roofs",
+        "tasks": [
+          "stack_blocks"
+        ]
+      },
+      {
+        "bytes": 588,
+        "line": 283,
+        "name": "blocks",
+        "tasks": [
+          "stack_blocks"
+        ]
+      },
+      {
+        "bytes": 1300,
+        "line": 299,
+        "name": "dish_centers",
+        "tasks": [
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 110,
+        "line": 331,
+        "name": "dishes",
+        "tasks": [
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 935,
+        "line": 336,
+        "name": "doll_group",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 169,
+        "line": 356,
+        "name": "doll_shape",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 1735,
+        "line": 363,
+        "name": "untangle",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 1228,
+        "line": 400,
+        "name": "dolls",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 2456,
+        "line": 428,
+        "name": "fold",
+        "tasks": [
+          "fold_clothes"
+        ]
+      },
+      {
+        "bytes": 996,
+        "line": 485,
+        "name": "hinge_pose",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 1880,
+        "line": 514,
+        "name": "pivot_fit",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 862,
+        "line": 566,
+        "name": "hinge_path",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 690,
+        "line": 587,
+        "name": "pivot_path",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 349,
+        "line": 605,
+        "name": "nudge",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 2148,
+        "line": 618,
+        "name": "vessels",
+        "tasks": [
+          "pour_liquid_into_cup"
+        ]
+      },
+      {
+        "bytes": 1088,
+        "line": 664,
+        "name": "pads",
+        "tasks": [
+          "arrange_largest_number"
+        ]
+      },
+      {
+        "bytes": 3091,
+        "line": 691,
+        "name": "stroke_digit",
+        "tasks": [
+          "arrange_largest_number"
+        ]
+      },
+      {
+        "bytes": 1525,
+        "line": 770,
+        "name": "stroke_candidates",
+        "tasks": [
+          "arrange_largest_number"
+        ]
+      },
+      {
+        "bytes": 712,
+        "line": 811,
+        "name": "glyphs",
+        "tasks": [
+          "arrange_largest_number"
+        ]
+      },
+      {
+        "bytes": 1565,
+        "line": 828,
+        "name": "nest_box",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1159,
+        "line": 865,
+        "name": "nest_balance",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 2490,
+        "line": 890,
+        "name": "nest_item",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 761,
+        "line": 951,
+        "name": "nest_scene",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 815,
+        "line": 969,
+        "name": "nest_path",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 2240,
+        "line": 988,
+        "name": "nest_clear",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1160,
+        "line": 1034,
+        "name": "nest_relay",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 574,
+        "line": 1060,
+        "name": "nest_room",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 3748,
+        "line": 1076,
+        "name": "nest_routes",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 445,
+        "line": 1151,
+        "name": "nest_carry",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 2031,
+        "line": 1161,
+        "name": "nest_receive",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 774,
+        "line": 1204,
+        "name": "nest_miss",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1962,
+        "line": 1223,
+        "name": "nest_entry",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 547,
+        "line": 1264,
+        "name": "nest_watch",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1389,
+        "line": 1280,
+        "name": "nest_pinch",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1101,
+        "line": 1306,
+        "name": "nest_handle",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1455,
+        "line": 1333,
+        "name": "nest_head",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 479,
+        "line": 1371,
+        "name": "nest_steady",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 4135,
+        "line": 1385,
+        "name": "pack",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 2419,
+        "line": 1479,
+        "name": "sweep_tools",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 81,
+        "line": 1536,
+        "name": "broom_turn",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 342,
+        "line": 1541,
+        "name": "scoop_brush",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1749,
+        "line": 1551,
+        "name": "scoop_lane",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 639,
+        "line": 1590,
+        "name": "gather_lip",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 761,
+        "line": 1607,
+        "name": "scoop_path",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1285,
+        "line": 1629,
+        "name": "scoop_handoff",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 713,
+        "line": 1662,
+        "name": "dust_shaft",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1112,
+        "line": 1680,
+        "name": "lip_shaft",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 183,
+        "line": 1707,
+        "name": "scoop_pick",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 245,
+        "line": 1714,
+        "name": "dust_pick",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 3253,
+        "line": 1721,
+        "name": "scoop_plan",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 526,
+        "line": 1784,
+        "name": "finish_blocks",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 2658,
+        "line": 1798,
+        "name": "finish_band",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 2590,
+        "line": 1852,
+        "name": "finish_push",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 334,
+        "line": 1910,
+        "name": "retain_gap",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 761,
+        "line": 1920,
+        "name": "retain_park",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1087,
+        "line": 1942,
+        "name": "tray_settle",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1055,
+        "line": 1972,
+        "name": "dust_check",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 5375,
+        "line": 1994,
+        "name": "sweep",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 83,
+        "line": 2121,
+        "name": "toast_axis",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 941,
+        "line": 2124,
+        "name": "toast_rim",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 823,
+        "line": 2143,
+        "name": "toast_rack",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 767,
+        "line": 2164,
+        "name": "toast_crust",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 830,
+        "line": 2181,
+        "name": "slice_outer",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 266,
+        "line": 2199,
+        "name": "crumb_source",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 2774,
+        "line": 2205,
+        "name": "toast_pass",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 733,
+        "line": 2276,
+        "name": "toast_shift",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 1094,
+        "line": 2291,
+        "name": "slot_offset",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 603,
+        "line": 2317,
+        "name": "slot_high",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 788,
+        "line": 2332,
+        "name": "slot_seat",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 777,
+        "line": 2352,
+        "name": "mug_bases",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 991,
+        "line": 2371,
+        "name": "mug_rack",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 178,
+        "line": 2396,
+        "name": "mug_ends",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 184,
+        "line": 2404,
+        "name": "mug_pegs",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 600,
+        "line": 2409,
+        "name": "mug_tiers",
+        "tasks": []
+      },
+      {
+        "bytes": 931,
+        "line": 2422,
+        "name": "mug_pairs",
+        "tasks": []
+      },
+      {
+        "bytes": 1048,
+        "line": 2445,
+        "name": "mug_handles",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 4623,
+        "line": 2466,
+        "name": "mug_contours",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 714,
+        "line": 2555,
+        "name": "mug_pose",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 785,
+        "line": 2571,
+        "name": "mug_overfly",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 1676,
+        "line": 2588,
+        "name": "mug_plan",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 611,
+        "line": 2627,
+        "name": "mug_pinch",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 4039,
+        "line": 2641,
+        "name": "hang",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 443,
+        "line": 2733,
+        "name": "mug_changed",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 942,
+        "line": 2743,
+        "name": "mug_views",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 1431,
+        "line": 2767,
+        "name": "mug_pair",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 2237,
+        "line": 2797,
+        "name": "mug_thread",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 1994,
+        "line": 2845,
+        "name": "mug_sight",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 1406,
+        "line": 2889,
+        "name": "mug_clearance",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 745,
+        "line": 2916,
+        "name": "crown_axis",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 2651,
+        "line": 2933,
+        "name": "desktop_transfer",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 934,
+        "line": 2996,
+        "name": "orient",
+        "tasks": [
+          "hang_mugs",
+          "make_toast",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1807,
+        "line": 3021,
+        "name": "worktop",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 884,
+        "line": 3064,
+        "name": "close_lid",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 1000,
+        "line": 3089,
+        "name": "dock_target",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 560,
+        "line": 3110,
+        "name": "edge_pose",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 2595,
+        "line": 3122,
+        "name": "file_laptop",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 466,
+        "line": 3192,
+        "name": "store_gear",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 241,
+        "line": 3206,
+        "name": "pivot_pose",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 988,
+        "line": 3212,
+        "name": "donor_edge",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 2890,
+        "line": 3233,
+        "name": "toast",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 1205,
+        "line": 3301,
+        "name": "pour",
+        "tasks": [
+          "pour_liquid_into_cup"
+        ]
+      },
+      {
+        "bytes": 2534,
+        "line": 3334,
+        "name": "stack",
+        "tasks": [
+          "stack_blocks",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 1921,
+        "line": 3397,
+        "name": "doll_row",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 2318,
+        "line": 3432,
+        "name": "arrange",
+        "tasks": [
+          "arrange_largest_number",
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 832,
+        "line": 3479,
+        "name": "episode",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 244,
+        "line": 3500,
+        "name": "policy",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      }
+    ],
+    "groups": {
+      "multi_task": {
+        "bytes": 14473,
+        "functions": 20
+      },
+      "single_task": {
+        "bytes": 130863,
+        "functions": 100
+      },
+      "unseen": {
+        "bytes": 2635,
+        "functions": 3
+      }
+    },
+    "module_bytes": 460,
+    "per_task": {
+      "arrange_largest_number": {
+        "calls": 646,
+        "complete": 1,
+        "frames": 655,
+        "rows": 15149,
+        "total": 32
+      },
+      "fold_clothes": {
+        "calls": 320,
+        "complete": 0,
+        "frames": 320,
+        "rows": 8326,
+        "total": 23
+      },
+      "hang_mugs": {
+        "calls": 1739,
+        "complete": 19,
+        "frames": 2088,
+        "rows": 43193,
+        "total": 65
+      },
+      "make_toast": {
+        "calls": 1907,
+        "complete": 15,
+        "frames": 2095,
+        "rows": 52868,
+        "total": 53
+      },
+      "pack_objects_into_box": {
+        "calls": 1832,
+        "complete": 10,
+        "frames": 1847,
+        "rows": 48951,
+        "total": 54
+      },
+      "pour_liquid_into_cup": {
+        "calls": 264,
+        "complete": 3,
+        "frames": 264,
+        "rows": 7179,
+        "total": 29
+      },
+      "push_T": {
+        "calls": 118,
+        "complete": 1,
+        "frames": 120,
+        "rows": 2658,
+        "total": 17
+      },
+      "sort_nesting_dolls_by_size": {
+        "calls": 1936,
+        "complete": 5,
+        "frames": 1963,
+        "rows": 30737,
+        "total": 59
+      },
+      "stack_blocks": {
+        "calls": 89,
+        "complete": 0,
+        "frames": 91,
+        "rows": 1983,
+        "total": 11
+      },
+      "stack_bowls": {
+        "calls": 268,
+        "complete": 0,
+        "frames": 287,
+        "rows": 6134,
+        "total": 26
+      },
+      "store_laptop_and_headphones": {
+        "calls": 6631,
+        "complete": 10,
+        "frames": 6800,
+        "rows": 53163,
+        "total": 86
+      },
+      "sweep_blocks": {
+        "calls": 1599,
+        "complete": 16,
+        "frames": 1659,
+        "rows": 41595,
+        "total": 56
+      }
+    },
+    "policy_bytes": 148431,
+    "policy_sha256": "a5abebd3746807e3a7a760d8c983bf617b0e859f8ceeee8fb86e7489d237b2ae",
+    "rows": 311936,
+    "scope": "Fixed RGB replay, including prefixes. Entry does not imply branch coverage or success.",
+    "total": 511
+  },
+  {
+    "accounting": "Whole UTF-8 lines from first decorator or def through body end, including nested code once. Remaining bytes are module_bytes.",
+    "calls": 17349,
+    "command_sha256": "384c5201e2b2c852daac82aa697b6bf5f4ba81547c5ab71efd6944e7ef7b3a87",
+    "complete": 80,
+    "corpus_sha256": "75d4a12e1e66856f0b1def8deb2adeaec751378ac4d2a4c01eb39faa6cee24a3",
+    "frames": 18189,
+    "functions": [
+      {
+        "bytes": 236,
+        "line": 6,
+        "name": "xy",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1440,
+        "line": 15,
+        "name": "ik",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 121,
+        "line": 62,
+        "name": "uv",
+        "tasks": [
+          "hang_mugs",
+          "make_toast",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 53,
+        "line": 67,
+        "name": "heading",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 47,
+        "line": 70,
+        "name": "perp",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "sort_nesting_dolls_by_size",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 51,
+        "line": 73,
+        "name": "axes",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 70,
+        "line": 77,
+        "name": "grid_xy",
+        "tasks": [
+          "make_toast",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 66,
+        "line": 80,
+        "name": "flat",
+        "tasks": [
+          "hang_mugs",
+          "make_toast",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 54,
+        "line": 83,
+        "name": "metric",
+        "tasks": [
+          "fold_clothes",
+          "make_toast",
+          "pack_objects_into_box",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 58,
+        "line": 86,
+        "name": "metric32",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 61,
+        "line": 89,
+        "name": "jaw",
+        "tasks": [
+          "arrange_largest_number",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 44,
+        "line": 92,
+        "name": "azimuth",
+        "tasks": [
+          "pack_objects_into_box",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 55,
+        "line": 95,
+        "name": "gap_xy",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 58,
+        "line": 98,
+        "name": "cost",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 75,
+        "line": 101,
+        "name": "one_arm",
+        "tasks": [
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 93,
+        "line": 104,
+        "name": "arm_span",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 50,
+        "line": 107,
+        "name": "tool_pitch",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "pack_objects_into_box",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 50,
+        "line": 110,
+        "name": "ease",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 47,
+        "line": 113,
+        "name": "ramp",
+        "tasks": [
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1445,
+        "line": 116,
+        "name": "pick_path",
+        "tasks": [
+          "arrange_largest_number",
+          "pack_objects_into_box",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 85,
+        "line": 158,
+        "name": "Motion.__init__",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 310,
+        "line": 162,
+        "name": "Motion.go",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 149,
+        "line": 172,
+        "name": "Motion.follow",
+        "tasks": [
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 116,
+        "line": 177,
+        "name": "Motion.both",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 120,
+        "line": 181,
+        "name": "Motion.take",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 151,
+        "line": 185,
+        "name": "Motion.park",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 496,
+        "line": 191,
+        "name": "Motion.transfer",
+        "tasks": [
+          "arrange_largest_number",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 110,
+        "line": 202,
+        "name": "visible",
+        "tasks": [
+          "hang_mugs",
+          "pour_liquid_into_cup",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 70,
+        "line": 205,
+        "name": "hsv",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 154,
+        "line": 208,
+        "name": "morph",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 227,
+        "line": 212,
+        "name": "outlines",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 173,
+        "line": 217,
+        "name": "long_side",
+        "tasks": [
+          "pack_objects_into_box",
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 223,
+        "line": 222,
+        "name": "regions",
+        "tasks": [
+          "push_T",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 189,
+        "line": 229,
+        "name": "footprint",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 488,
+        "line": 235,
+        "name": "objects",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 81,
+        "line": 248,
+        "name": "labels_for",
+        "tasks": [
+          "hang_mugs",
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 109,
+        "line": 251,
+        "name": "circle_fit",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "pour_liquid_into_cup",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 1846,
+        "line": 254,
+        "name": "rims",
+        "tasks": [
+          "arrange_largest_number",
+          "hang_mugs",
+          "pour_liquid_into_cup",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 220,
+        "line": 295,
+        "name": "pieces",
+        "tasks": [
+          "arrange_largest_number",
+          "pack_objects_into_box",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 513,
+        "line": 301,
+        "name": "cubes",
+        "tasks": [
+          "stack_blocks",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 242,
+        "line": 313,
+        "name": "tabletop",
+        "tasks": [
+          "stack_blocks"
+        ]
+      },
+      {
+        "bytes": 1019,
+        "line": 319,
+        "name": "roofs",
+        "tasks": [
+          "stack_blocks"
+        ]
+      },
+      {
+        "bytes": 588,
+        "line": 346,
+        "name": "blocks",
+        "tasks": [
+          "stack_blocks"
+        ]
+      },
+      {
+        "bytes": 1171,
+        "line": 362,
+        "name": "dish_centers",
+        "tasks": [
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 110,
+        "line": 390,
+        "name": "dishes",
+        "tasks": [
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 816,
+        "line": 395,
+        "name": "doll_group",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 156,
+        "line": 415,
+        "name": "doll_shape",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 1735,
+        "line": 422,
+        "name": "untangle",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 1228,
+        "line": 459,
+        "name": "dolls",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 2428,
+        "line": 487,
+        "name": "fold",
+        "tasks": [
+          "fold_clothes"
+        ]
+      },
+      {
+        "bytes": 715,
+        "line": 544,
+        "name": "hinge_pose",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 1679,
+        "line": 567,
+        "name": "pivot_fit",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 858,
+        "line": 614,
+        "name": "hinge_path",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 690,
+        "line": 635,
+        "name": "pivot_path",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 323,
+        "line": 653,
+        "name": "nudge",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 1992,
+        "line": 665,
+        "name": "vessels",
+        "tasks": [
+          "pour_liquid_into_cup"
+        ]
+      },
+      {
+        "bytes": 1004,
+        "line": 709,
+        "name": "pads",
+        "tasks": [
+          "arrange_largest_number"
+        ]
+      },
+      {
+        "bytes": 3083,
+        "line": 733,
+        "name": "stroke_digit",
+        "tasks": [
+          "arrange_largest_number"
+        ]
+      },
+      {
+        "bytes": 1442,
+        "line": 812,
+        "name": "stroke_candidates",
+        "tasks": [
+          "arrange_largest_number"
+        ]
+      },
+      {
+        "bytes": 646,
+        "line": 853,
+        "name": "glyphs",
+        "tasks": [
+          "arrange_largest_number"
+        ]
+      },
+      {
+        "bytes": 1536,
+        "line": 870,
+        "name": "nest_box",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1152,
+        "line": 907,
+        "name": "nest_balance",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 2404,
+        "line": 932,
+        "name": "nest_item",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 703,
+        "line": 991,
+        "name": "nest_scene",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 815,
+        "line": 1009,
+        "name": "nest_path",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 2233,
+        "line": 1028,
+        "name": "nest_clear",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1097,
+        "line": 1074,
+        "name": "nest_relay",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 578,
+        "line": 1100,
+        "name": "nest_room",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 3710,
+        "line": 1117,
+        "name": "nest_routes",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 425,
+        "line": 1192,
+        "name": "nest_carry",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 2008,
+        "line": 1202,
+        "name": "nest_receive",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 744,
+        "line": 1245,
+        "name": "nest_miss",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1945,
+        "line": 1264,
+        "name": "nest_entry",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 547,
+        "line": 1305,
+        "name": "nest_watch",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1344,
+        "line": 1321,
+        "name": "nest_pinch",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1059,
+        "line": 1347,
+        "name": "nest_handle",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 1400,
+        "line": 1374,
+        "name": "nest_head",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 479,
+        "line": 1412,
+        "name": "nest_steady",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 4096,
+        "line": 1426,
+        "name": "pack",
+        "tasks": [
+          "pack_objects_into_box"
+        ]
+      },
+      {
+        "bytes": 2296,
+        "line": 1519,
+        "name": "sweep_tools",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 81,
+        "line": 1575,
+        "name": "broom_turn",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 325,
+        "line": 1580,
+        "name": "scoop_brush",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1700,
+        "line": 1590,
+        "name": "scoop_lane",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 614,
+        "line": 1628,
+        "name": "gather_lip",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 200,
+        "line": 1645,
+        "name": "aligned",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 761,
+        "line": 1653,
+        "name": "scoop_path",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1256,
+        "line": 1675,
+        "name": "scoop_handoff",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 583,
+        "line": 1708,
+        "name": "dust_shaft",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1061,
+        "line": 1725,
+        "name": "lip_shaft",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 94,
+        "line": 1751,
+        "name": "put_down",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 183,
+        "line": 1754,
+        "name": "scoop_pick",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 245,
+        "line": 1761,
+        "name": "dust_pick",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 3104,
+        "line": 1768,
+        "name": "scoop_plan",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 89,
+        "line": 1831,
+        "name": "finish_blocks",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 2374,
+        "line": 1835,
+        "name": "finish_band",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 2385,
+        "line": 1886,
+        "name": "finish_push",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 319,
+        "line": 1941,
+        "name": "retain_gap",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 539,
+        "line": 1951,
+        "name": "retain_park",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 828,
+        "line": 1966,
+        "name": "tray_settle",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1032,
+        "line": 1989,
+        "name": "dust_check",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 4771,
+        "line": 2011,
+        "name": "sweep",
+        "tasks": [
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 907,
+        "line": 2126,
+        "name": "toast_rim",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 783,
+        "line": 2145,
+        "name": "toast_rack",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 299,
+        "line": 2166,
+        "name": "golden",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 579,
+        "line": 2173,
+        "name": "toast_crust",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 655,
+        "line": 2188,
+        "name": "slice_outer",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 266,
+        "line": 2204,
+        "name": "crumb_source",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 2758,
+        "line": 2210,
+        "name": "toast_pass",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 708,
+        "line": 2281,
+        "name": "toast_shift",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 1088,
+        "line": 2296,
+        "name": "slot_offset",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 589,
+        "line": 2322,
+        "name": "slot_high",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 782,
+        "line": 2337,
+        "name": "slot_seat",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 621,
+        "line": 2357,
+        "name": "mug_bases",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 935,
+        "line": 2375,
+        "name": "mug_rack",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 178,
+        "line": 2400,
+        "name": "mug_ends",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 184,
+        "line": 2408,
+        "name": "mug_pegs",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 528,
+        "line": 2413,
+        "name": "mug_tiers",
+        "tasks": []
+      },
+      {
+        "bytes": 875,
+        "line": 2426,
+        "name": "mug_pairs",
+        "tasks": []
+      },
+      {
+        "bytes": 1003,
+        "line": 2449,
+        "name": "mug_handles",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 4441,
+        "line": 2470,
+        "name": "mug_contours",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 668,
+        "line": 2555,
+        "name": "mug_pose",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 775,
+        "line": 2570,
+        "name": "mug_overfly",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 96,
+        "line": 2587,
+        "name": "rim_grasp",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 1617,
+        "line": 2590,
+        "name": "mug_plan",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 549,
+        "line": 2629,
+        "name": "mug_pinch",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 3972,
+        "line": 2643,
+        "name": "hang",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 443,
+        "line": 2734,
+        "name": "mug_changed",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 942,
+        "line": 2744,
+        "name": "mug_views",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 1431,
+        "line": 2768,
+        "name": "mug_pair",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 2193,
+        "line": 2798,
+        "name": "mug_thread",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 1918,
+        "line": 2845,
+        "name": "mug_sight",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 1368,
+        "line": 2889,
+        "name": "mug_clearance",
+        "tasks": [
+          "hang_mugs"
+        ]
+      },
+      {
+        "bytes": 642,
+        "line": 2916,
+        "name": "crown_axis",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 2594,
+        "line": 2932,
+        "name": "desktop_transfer",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 888,
+        "line": 2995,
+        "name": "orient",
+        "tasks": [
+          "hang_mugs",
+          "make_toast",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 1645,
+        "line": 3019,
+        "name": "worktop",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 884,
+        "line": 3061,
+        "name": "close_lid",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 831,
+        "line": 3086,
+        "name": "dock_target",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 458,
+        "line": 3106,
+        "name": "edge_pose",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 2492,
+        "line": 3117,
+        "name": "file_laptop",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 466,
+        "line": 3187,
+        "name": "store_gear",
+        "tasks": [
+          "store_laptop_and_headphones"
+        ]
+      },
+      {
+        "bytes": 241,
+        "line": 3201,
+        "name": "pivot_pose",
+        "tasks": [
+          "push_T"
+        ]
+      },
+      {
+        "bytes": 832,
+        "line": 3207,
+        "name": "donor_edge",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 2807,
+        "line": 3227,
+        "name": "toast",
+        "tasks": [
+          "make_toast"
+        ]
+      },
+      {
+        "bytes": 1183,
+        "line": 3295,
+        "name": "pour",
+        "tasks": [
+          "pour_liquid_into_cup"
+        ]
+      },
+      {
+        "bytes": 111,
+        "line": 3328,
+        "name": "observe",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 2387,
+        "line": 3333,
+        "name": "stack",
+        "tasks": [
+          "stack_blocks",
+          "stack_bowls"
+        ]
+      },
+      {
+        "bytes": 1845,
+        "line": 3394,
+        "name": "doll_row",
+        "tasks": [
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 2197,
+        "line": 3429,
+        "name": "arrange",
+        "tasks": [
+          "arrange_largest_number",
+          "sort_nesting_dolls_by_size"
+        ]
+      },
+      {
+        "bytes": 753,
+        "line": 3473,
+        "name": "episode",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      },
+      {
+        "bytes": 244,
+        "line": 3492,
+        "name": "policy",
+        "tasks": [
+          "arrange_largest_number",
+          "fold_clothes",
+          "hang_mugs",
+          "make_toast",
+          "pack_objects_into_box",
+          "pour_liquid_into_cup",
+          "push_T",
+          "sort_nesting_dolls_by_size",
+          "stack_blocks",
+          "stack_bowls",
+          "store_laptop_and_headphones",
+          "sweep_blocks"
+        ]
+      }
+    ],
+    "groups": {
+      "multi_task": {
+        "bytes": 16186,
+        "functions": 43
+      },
+      "single_task": {
+        "bytes": 125106,
+        "functions": 106
+      },
+      "unseen": {
+        "bytes": 1403,
+        "functions": 2
+      }
+    },
+    "module_bytes": 488,
+    "per_task": {
+      "arrange_largest_number": {
+        "calls": 646,
+        "complete": 1,
+        "frames": 655,
+        "rows": 15149,
+        "total": 32
+      },
+      "fold_clothes": {
+        "calls": 320,
+        "complete": 0,
+        "frames": 320,
+        "rows": 8326,
+        "total": 23
+      },
+      "hang_mugs": {
+        "calls": 1739,
+        "complete": 19,
+        "frames": 2088,
+        "rows": 43193,
+        "total": 65
+      },
+      "make_toast": {
+        "calls": 1907,
+        "complete": 15,
+        "frames": 2095,
+        "rows": 52868,
+        "total": 53
+      },
+      "pack_objects_into_box": {
+        "calls": 1832,
+        "complete": 10,
+        "frames": 1847,
+        "rows": 48951,
+        "total": 54
+      },
+      "pour_liquid_into_cup": {
+        "calls": 264,
+        "complete": 3,
+        "frames": 264,
+        "rows": 7179,
+        "total": 29
+      },
+      "push_T": {
+        "calls": 118,
+        "complete": 1,
+        "frames": 120,
+        "rows": 2658,
+        "total": 17
+      },
+      "sort_nesting_dolls_by_size": {
+        "calls": 1936,
+        "complete": 5,
+        "frames": 1963,
+        "rows": 30737,
+        "total": 59
+      },
+      "stack_blocks": {
+        "calls": 89,
+        "complete": 0,
+        "frames": 91,
+        "rows": 1983,
+        "total": 11
+      },
+      "stack_bowls": {
+        "calls": 268,
+        "complete": 0,
+        "frames": 287,
+        "rows": 6134,
+        "total": 26
+      },
+      "store_laptop_and_headphones": {
+        "calls": 6631,
+        "complete": 10,
+        "frames": 6800,
+        "rows": 53163,
+        "total": 86
+      },
+      "sweep_blocks": {
+        "calls": 1599,
+        "complete": 16,
+        "frames": 1659,
+        "rows": 41595,
+        "total": 56
+      }
+    },
+    "policy_bytes": 143183,
+    "policy_sha256": "bbe62bb472f37c95cdb856ca4931df2eb85cf2d7ddbc0f215bbc089eb5983734",
+    "rows": 311936,
+    "scope": "Fixed RGB replay, including prefixes. Entry does not imply branch coverage or success.",
+    "total": 511
+  }
+]

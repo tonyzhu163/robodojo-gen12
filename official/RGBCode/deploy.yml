@@ -1,0 +1,6 @@
+policy_name: RGBCode
+action_type: joint
+env_cfg_type: arx_x5
+protocol: ws
+eval_batch: true
+ws_ping_timeout_s: 180
